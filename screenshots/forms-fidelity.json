@@ -1,0 +1,825 @@
+{
+  "pages": {
+    "contact-1440": {
+      "title": "Contact Us | Hi-Tech SMT Systems",
+      "canonical": "http://localhost:3000/contact-us",
+      "h1": "Talk to the Team About Your SMT Requirements",
+      "h2": [
+        "Tell Us About Your Requirement",
+        "How Your Enquiry Is Handled",
+        "Navigation",
+        "Compliance",
+        "Global Association"
+      ],
+      "description": "Contact Hi-Tech SMT Systems about SMT line planning, through-hole automation, component storage, equipment enquiries or technical support.",
+      "activeNav": "Contact Us",
+      "document": {
+        "scrollWidth": 1440,
+        "scrollHeight": 2366
+      },
+      "form": {
+        "fields": [
+          {
+            "name": "name",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "company",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "email",
+            "tag": "input",
+            "type": "email",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "phone",
+            "tag": "input",
+            "type": "tel",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "enquiryType",
+            "tag": "select",
+            "type": null,
+            "value": "technology-upgrade",
+            "required": true
+          },
+          {
+            "name": "product",
+            "tag": "input",
+            "type": "hidden",
+            "value": "juki-jm-20",
+            "required": false
+          },
+          {
+            "name": "message",
+            "tag": "textarea",
+            "type": null,
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "consent",
+            "tag": "input",
+            "type": "checkbox",
+            "value": "on",
+            "required": false
+          },
+          {
+            "name": null,
+            "tag": "button",
+            "type": "submit",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "website",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          }
+        ],
+        "submitLabel": "Send Enquiryarrow_forward"
+      },
+      "productBox": "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"http://localhost:3000/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact Us\"}]}Homechevron_rightContact UsverifiedContact UsTalk to the Team About Your SMT RequirementsShare your application, equipment question or support requirement. The details you provide help us prepare a relevant response.Start an Enquiryarrow_forwardSend a Project BriefSend an EnquiryTell Us About Your RequirementFields marked with an asterisk are required. Everything else helps us understand the context.Full name *Company(optional)Work email *Phone(optional)Enquiry type *Select an enquiry typeNew SMT lineLine expansionTechnology upgradeProduct enquiryTechnical supportOtherexpand_moreReplacing or modernising existing equipment.Product of interestprecision_manufacturingJM-20How can we help? *Include board details, component types and any deadlines if you have them.I agree to be contacted by Hi-Tech SMT Systems about this enquiry. *Send Enquiryarrow_forwardYour details are used only to respond to this enquiry.Company websiteBefore You WritecheckThe application or product you are manufacturing.checkBoard dimensions, panelisation and component mix.checkSMT, through-hole and odd-form component counts.checkTarget output, floor space and any constraints.checkYour current equipment, if you are expanding or upgrading.Planning Something Larger?Use the project brief form for a new line, an expansion or a technology upgrade. You can share board data, output targets and your timeline in one place.Send a Project Briefarrow_forwardWhat Happens NextHow Your Enquiry Is HandledA straightforward review, followed by the questions needed to move the requirement forward.mark_email_unreadWe review the detailsYour enquiry is read against the application, equipment and support question you describe.forumWe clarify the scopeIf something is missing, we follow up with the specific questions needed to understand the requirement.engineeringWe recommend a directionYou receive a considered next step — a configuration, a solution pathway or a technical discussion.verifiedHi-Tech SMT works with an association with JUKI Corporation, Japan, across SMT line planning, through-hole automation and component storage projects. Learn about our approach.Browse Productsarrow_forward",
+      "images": [
+        {
+          "loaded": true,
+          "src": "/_next/image?url=%2Fplaceholders%2Ffacility-hero.webp&w=3840&q=75"
+        }
+      ],
+      "url": "/contact-us?type=technology-upgrade&product=juki-jm-20",
+      "viewport": 1440,
+      "consoleErrors": [],
+      "badResponses": [],
+      "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-contact-1440-1440.png"
+    },
+    "contact-390": {
+      "title": "Contact Us | Hi-Tech SMT Systems",
+      "canonical": "http://localhost:3000/contact-us",
+      "h1": "Talk to the Team About Your SMT Requirements",
+      "h2": [
+        "Tell Us About Your Requirement",
+        "How Your Enquiry Is Handled",
+        "Navigation",
+        "Compliance",
+        "Global Association"
+      ],
+      "description": "Contact Hi-Tech SMT Systems about SMT line planning, through-hole automation, component storage, equipment enquiries or technical support.",
+      "activeNav": "Contact Us",
+      "document": {
+        "scrollWidth": 390,
+        "scrollHeight": 4907
+      },
+      "form": {
+        "fields": [
+          {
+            "name": "name",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "company",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "email",
+            "tag": "input",
+            "type": "email",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "phone",
+            "tag": "input",
+            "type": "tel",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "enquiryType",
+            "tag": "select",
+            "type": null,
+            "value": "technology-upgrade",
+            "required": true
+          },
+          {
+            "name": "product",
+            "tag": "input",
+            "type": "hidden",
+            "value": "juki-jm-20",
+            "required": false
+          },
+          {
+            "name": "message",
+            "tag": "textarea",
+            "type": null,
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "consent",
+            "tag": "input",
+            "type": "checkbox",
+            "value": "on",
+            "required": false
+          },
+          {
+            "name": null,
+            "tag": "button",
+            "type": "submit",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "website",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          }
+        ],
+        "submitLabel": "Send Enquiryarrow_forward"
+      },
+      "productBox": "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"http://localhost:3000/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact Us\"}]}Homechevron_rightContact UsverifiedContact UsTalk to the Team About Your SMT RequirementsShare your application, equipment question or support requirement. The details you provide help us prepare a relevant response.Start an Enquiryarrow_forwardSend a Project BriefSend an EnquiryTell Us About Your RequirementFields marked with an asterisk are required. Everything else helps us understand the context.Full name *Company(optional)Work email *Phone(optional)Enquiry type *Select an enquiry typeNew SMT lineLine expansionTechnology upgradeProduct enquiryTechnical supportOtherexpand_moreReplacing or modernising existing equipment.Product of interestprecision_manufacturingJM-20How can we help? *Include board details, component types and any deadlines if you have them.I agree to be contacted by Hi-Tech SMT Systems about this enquiry. *Send Enquiryarrow_forwardYour details are used only to respond to this enquiry.Company websiteBefore You WritecheckThe application or product you are manufacturing.checkBoard dimensions, panelisation and component mix.checkSMT, through-hole and odd-form component counts.checkTarget output, floor space and any constraints.checkYour current equipment, if you are expanding or upgrading.Planning Something Larger?Use the project brief form for a new line, an expansion or a technology upgrade. You can share board data, output targets and your timeline in one place.Send a Project Briefarrow_forwardWhat Happens NextHow Your Enquiry Is HandledA straightforward review, followed by the questions needed to move the requirement forward.mark_email_unreadWe review the detailsYour enquiry is read against the application, equipment and support question you describe.forumWe clarify the scopeIf something is missing, we follow up with the specific questions needed to understand the requirement.engineeringWe recommend a directionYou receive a considered next step — a configuration, a solution pathway or a technical discussion.verifiedHi-Tech SMT works with an association with JUKI Corporation, Japan, across SMT line planning, through-hole automation and component storage projects. Learn about our approach.Browse Productsarrow_forward",
+      "images": [
+        {
+          "loaded": true,
+          "src": "/_next/image?url=%2Fplaceholders%2Ffacility-hero.webp&w=3840&q=75"
+        }
+      ],
+      "url": "/contact-us?type=technology-upgrade&product=juki-jm-20",
+      "viewport": 390,
+      "consoleErrors": [],
+      "badResponses": [],
+      "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-contact-390-390.png"
+    },
+    "discuss-1440": {
+      "title": "Discuss Your Project | Hi-Tech SMT Systems",
+      "canonical": "http://localhost:3000/discuss-project",
+      "h1": "Discuss Your SMT Manufacturing Project",
+      "h2": [
+        "Share What You Are Planning",
+        "What Happens With Your Brief",
+        "Navigation",
+        "Compliance",
+        "Global Association"
+      ],
+      "description": "Send Hi-Tech SMT Systems a project brief for a new SMT line, a line expansion or a manufacturing technology upgrade.",
+      "activeNav": null,
+      "document": {
+        "scrollWidth": 1440,
+        "scrollHeight": 2626
+      },
+      "form": {
+        "fields": [
+          {
+            "name": "name",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "company",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "email",
+            "tag": "input",
+            "type": "email",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "phone",
+            "tag": "input",
+            "type": "tel",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "enquiryType",
+            "tag": "select",
+            "type": null,
+            "value": "line-expansion",
+            "required": true
+          },
+          {
+            "name": "timeline",
+            "tag": "select",
+            "type": null,
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "boardSize",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "annualVolume",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "currentSetup",
+            "tag": "textarea",
+            "type": null,
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "message",
+            "tag": "textarea",
+            "type": null,
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "consent",
+            "tag": "input",
+            "type": "checkbox",
+            "value": "on",
+            "required": false
+          },
+          {
+            "name": null,
+            "tag": "button",
+            "type": "submit",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "website",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          }
+        ],
+        "submitLabel": "Send Project Briefarrow_forward"
+      },
+      "productBox": null,
+      "images": [
+        {
+          "loaded": true,
+          "src": "/_next/image?url=%2Fplaceholders%2Ffacility-hero.webp&w=3840&q=75"
+        }
+      ],
+      "url": "/discuss-project?type=line-expansion",
+      "viewport": 1440,
+      "consoleErrors": [],
+      "badResponses": [],
+      "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-discuss-1440-1440.png"
+    },
+    "discuss-390": {
+      "title": "Discuss Your Project | Hi-Tech SMT Systems",
+      "canonical": "http://localhost:3000/discuss-project",
+      "h1": "Discuss Your SMT Manufacturing Project",
+      "h2": [
+        "Share What You Are Planning",
+        "What Happens With Your Brief",
+        "Navigation",
+        "Compliance",
+        "Global Association"
+      ],
+      "description": "Send Hi-Tech SMT Systems a project brief for a new SMT line, a line expansion or a manufacturing technology upgrade.",
+      "activeNav": null,
+      "document": {
+        "scrollWidth": 390,
+        "scrollHeight": 5683
+      },
+      "form": {
+        "fields": [
+          {
+            "name": "name",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "company",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "email",
+            "tag": "input",
+            "type": "email",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "phone",
+            "tag": "input",
+            "type": "tel",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "enquiryType",
+            "tag": "select",
+            "type": null,
+            "value": "line-expansion",
+            "required": true
+          },
+          {
+            "name": "timeline",
+            "tag": "select",
+            "type": null,
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "boardSize",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "annualVolume",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "currentSetup",
+            "tag": "textarea",
+            "type": null,
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "message",
+            "tag": "textarea",
+            "type": null,
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "consent",
+            "tag": "input",
+            "type": "checkbox",
+            "value": "on",
+            "required": false
+          },
+          {
+            "name": null,
+            "tag": "button",
+            "type": "submit",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "website",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          }
+        ],
+        "submitLabel": "Send Project Briefarrow_forward"
+      },
+      "productBox": null,
+      "images": [
+        {
+          "loaded": true,
+          "src": "/_next/image?url=%2Fplaceholders%2Ffacility-hero.webp&w=3840&q=75"
+        }
+      ],
+      "url": "/discuss-project?type=line-expansion",
+      "viewport": 390,
+      "consoleErrors": [],
+      "badResponses": [],
+      "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-discuss-390-390.png"
+    },
+    "product-1440": {
+      "title": "JUKI JM-20 Multitask Platform | Hi-Tech SMT Systems",
+      "canonical": "http://localhost:3000/products/juki-jm-20",
+      "h1": "JM-20 Multitask Platform",
+      "h2": [
+        "Larger-board automation for heavier components",
+        "Engineered for Automated Insertion",
+        "JM-20 Technical Specifications",
+        "Configuration Options",
+        "Feeder Capacity",
+        "JM-10",
+        "Request a JM-20 Enquiry",
+        "Navigation",
+        "Compliance",
+        "Global Association"
+      ],
+      "description": "JUKI JM-20 advanced multitask platform for larger through-hole components and L/XL boards, with laser lead detection and up to 55 mm component height.",
+      "activeNav": "Products",
+      "document": {
+        "scrollWidth": 1440,
+        "scrollHeight": 8048
+      },
+      "form": {
+        "fields": [
+          {
+            "name": "name",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "company",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "email",
+            "tag": "input",
+            "type": "email",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "phone",
+            "tag": "input",
+            "type": "tel",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "enquiryType",
+            "tag": "select",
+            "type": null,
+            "value": "product-enquiry",
+            "required": true
+          },
+          {
+            "name": "product",
+            "tag": "input",
+            "type": "hidden",
+            "value": "juki-jm-20",
+            "required": false
+          },
+          {
+            "name": "message",
+            "tag": "textarea",
+            "type": null,
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "consent",
+            "tag": "input",
+            "type": "checkbox",
+            "value": "on",
+            "required": false
+          },
+          {
+            "name": null,
+            "tag": "button",
+            "type": "submit",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "website",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          }
+        ],
+        "submitLabel": "Send Product Enquiryarrow_forward"
+      },
+      "productBox": "{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"JM-20 JM Series\",\"model\":\"JM-20\",\"description\":\"JUKI JM-20 advanced multitask platform for larger through-hole components and L/XL boards, with laser lead detection and up to 55 mm component height.\",\"image\":\"http://localhost:3000/products/juki-jm-20.webp\",\"url\":\"http://localhost:3000/products/juki-jm-20\",\"brand\":{\"@type\":\"Brand\",\"name\":\"JUKI\"},\"manufacturer\":{\"@type\":\"Organization\",\"name\":\"JUKI Corporation\"},\"category\":\"Solution for Through Hole Automation\"}{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Products\",\"item\":\"http://localhost:3000/products\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"JM-20\"}]}Productschevron_rightJM-20verifiedJUKI · JM SeriesJM-20 Multitask PlatformAdvanced model for larger/heavier components and larger boards.Request an Enquiryarrow_forwardCompare ModelsProduct image reproduced from the JUKI JM Series brochure.OverviewLarger-board automation for heavier componentsThe JM-20 is the advanced model in the JM Series, built for larger boards, heavier PCBs up to 4 kg and components up to 55 mm. It is available in L-size and XL-size board configurations.Like the JM-10, it combines AI, SMT and MI component handling on one platform. The laser sensor measures the component body and lead tips, and the component detection function monitors pick, fall and release to reduce defects.Board size (double clamp, XL)800 × 560 mmComponent height28 mm / 55 mmPlacement accuracy (laser)±0.05 mmMass (approximately)1,760–1,985 kgCapabilitiesEngineered for Automated InsertionLaser measurement and component detection are central to the JM Series, alongside a wide choice of feeders and options.center_focus_strongLaser lead detectionThe laser sensor measures the component body and lead tips for accurate insertion.fact_checkComponent detectionConfirms the correct part is picked, detects a fall before placement and checks release on the board.straightenL-size and XL-size boardsSingle-clamp boards up to 410 × 560 mm and double-clamp boards up to 800 × 560 mm with the long-board option.scaleHeavier componentsHandles PCBs up to 4 kg and component heights up to 55 mm.view_weekWide feeder varietyTape, stick, radial, axial, tray and bulk feeders, with custom feeders available.publicGlobal supportBacked by JUKI's worldwide support network and customization response.SpecificationsJM-20 Technical SpecificationsValues are reproduced from the JUKI JM Series brochure (Aug-2013 / Rev.02). Optional items carry the brochure footnotes.Scroll horizontally to see every column.JM-20 specification tableSpecificationL-size boardXL-size boardBoard & Component HandlingBoard size — single clamp410 × 360 mm410 × 560 mmBoard size — double clamp800 × 360 mm*1800 × 560 mm*1PCB weightMax. 4 kgComponent height28 mm / 55 mmComponent size — laser recognition0603 ~ □50 mmComponent size — vision recognition (54 mm camera)*2□3 mm ~ □50 mmComponent size — vision recognition (27 mm camera)*21005 ~ □24 mmSpeed & AccuracyInsertion and placement speed figures are stated for component height 28 mm.*3Insertion speed — vacuum (JUKI condition)0.8 sec/partInsertion speed — gripper (JUKI condition)1.3 sec/partPlacement speed — chip (optimal)15,500 CPH*2Placement speed — IC4,200 CPH*2Placement accuracy — laser recognition±0.05 mm (3σ)Placement accuracy — vision recognition*2±0.04 mmUtilities & InstallationResidual number of components controlOptional*2Power supply200 to 415 VAC 3-phaseApparent power2.0 kVACircuit breakerOptional*2Operation air pressure0.5 ± 0.05 MPaAir consumption50 L/minVacuum pumpStandardConveyor height900 mm (950 mm optional)Machine dimensions (W × D × H)*41,500 × 1,657 × 1,550 mm1,500 × 1,892 × 1,550 mmMass (approximately)1,760 kg1,985 kg*1 Requires long PWB option (indexes PWB twice).*2 Optional specification.*3 For component height 28 mm.*4 Dimensions of machine described are for conveyor height 900 mm.OptionsConfiguration OptionsThe brochure options matrix is shown in full so both JM models can be compared side by side.Scroll horizontally to see every column.Available options for the JM-10 and JM-20OptionJM-10JM-20This modelATC 6–6add_circleOptional—Not applicableATC 10–12—Not applicableadd_circleOptionalCheck nozzle base*1—Not applicableadd_circleOptionalC-ATC (ATC for chuck nozzle)—Not applicableadd_circleOptionalRear side operation unit—Not applicableadd_circleOptionalConveyor extension 150 mm—Not applicableadd_circleOptionalConveyor extension 250 mm—Not applicableadd_circleOptionalConveyor guide 100 mmadd_circleOptional—Not applicableThree-color signal light (with buzzer)add_circleOptionaladd_circleOptionalVacuum pumpadd_circleOptionalcheck_circleStandardMain line filteradd_circleOptionaladd_circleOptionalCircuit breakeradd_circleOptionaladd_circleOptionalConveyor height 950 mmadd_circleOptionaladd_circleOptionalPlacement force control—Not applicableadd_circleOptionalLong board support—Not applicablecheck_circleStandardVision centering system (54 mm view camera)add_circleOptionaladd_circleOptionalVision centering system (27 mm view camera)add_circleOptionaladd_circleOptionalSMT feeder version bank (selectable front and/or rear)—Not applicableadd_circleOptionalSMT connector bracket—Not applicableadd_circleOptionalMI Line Optimizer*2add_circleOptionaladd_circleOptionalResidual number of components controladd_circleOptionaladd_circleOptional*1 For the chuck nozzle, separate custom parts will be required.*2 This option is available for line control optimization.Standard = included with the model; Optional = available as an option; — = not applicable to that model.Feeder CapacityFeeder CapacityMaximum applicable number of the same feeder, with front and rear combined.Scroll horizontally to see every column.Maximum feeder capacity for the JM-10 and JM-20Feeder typeJM-10JM-20This modelTape feeder (8 mm tape)6080Radial feeder MRF-S2026Radial feeder MRF-L1420Axial feeder MAF-S1622Axial feeder MAF-L1216Stick feeder1216Bowl feeder MBF*11–2—Bowl feeder MBF-C*412Bowl feeder MBF-L*422Tray holder TRS (full)*212Matrix tray server MTS*211*1 Customization possible.*2 Please contact our sales person for tray specification detail.*3 Max. applicable number of same feeders (front and rear total).*4 Max. 2 units for an MBF bank, max. 1 unit for a mechanical bank.*5 Applicable only on front side.*6 Applicable only on rear side.Also in the JM SeriesJM-10Compact model for applications with smaller components.View JM-10arrow_forwardCompare ModelsEnquire About the JM-20Request a JM-20 EnquiryTell Hi-Tech SMT about your boards, components and production targets. We'll confirm the right JM-20 configuration and options with you.check_circleBoard size, panelisation and component mix.check_circleThrough-hole, odd-form and SMD component counts.check_circleOptions, feeders or line integration you are considering.Full name *Company(optional)Work email *Phone(optional)Enquiry type *Select an enquiry typeNew SMT lineLine expansionTechnology upgradeProduct enquiryTechnical supportOtherexpand_moreA specific machine, option or feeder.Product of interestprecision_manufacturingJM-20 — JM SeriesYour requirements *Tell us about the boards, components and options you are considering.I agree to be contacted by Hi-Tech SMT Systems about this enquiry. *Send Product Enquiryarrow_forwardYour details are used only to respond to this enquiry.Company website",
+      "images": [
+        {
+          "loaded": true,
+          "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-20.webp&w=3840&q=75"
+        },
+        {
+          "loaded": true,
+          "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-20.webp&w=3840&q=75"
+        }
+      ],
+      "url": "/products/juki-jm-20",
+      "viewport": 1440,
+      "consoleErrors": [],
+      "badResponses": [],
+      "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-product-1440-1440.png"
+    },
+    "product-390": {
+      "title": "JUKI JM-20 Multitask Platform | Hi-Tech SMT Systems",
+      "canonical": "http://localhost:3000/products/juki-jm-20",
+      "h1": "JM-20 Multitask Platform",
+      "h2": [
+        "Larger-board automation for heavier components",
+        "Engineered for Automated Insertion",
+        "JM-20 Technical Specifications",
+        "Configuration Options",
+        "Feeder Capacity",
+        "JM-10",
+        "Request a JM-20 Enquiry",
+        "Navigation",
+        "Compliance",
+        "Global Association"
+      ],
+      "description": "JUKI JM-20 advanced multitask platform for larger through-hole components and L/XL boards, with laser lead detection and up to 55 mm component height.",
+      "activeNav": "Products",
+      "document": {
+        "scrollWidth": 390,
+        "scrollHeight": 12280
+      },
+      "form": {
+        "fields": [
+          {
+            "name": "name",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "company",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "email",
+            "tag": "input",
+            "type": "email",
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "phone",
+            "tag": "input",
+            "type": "tel",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "enquiryType",
+            "tag": "select",
+            "type": null,
+            "value": "product-enquiry",
+            "required": true
+          },
+          {
+            "name": "product",
+            "tag": "input",
+            "type": "hidden",
+            "value": "juki-jm-20",
+            "required": false
+          },
+          {
+            "name": "message",
+            "tag": "textarea",
+            "type": null,
+            "value": "",
+            "required": true
+          },
+          {
+            "name": "consent",
+            "tag": "input",
+            "type": "checkbox",
+            "value": "on",
+            "required": false
+          },
+          {
+            "name": null,
+            "tag": "button",
+            "type": "submit",
+            "value": "",
+            "required": false
+          },
+          {
+            "name": "website",
+            "tag": "input",
+            "type": "text",
+            "value": "",
+            "required": false
+          }
+        ],
+        "submitLabel": "Send Product Enquiryarrow_forward"
+      },
+      "productBox": "{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"JM-20 JM Series\",\"model\":\"JM-20\",\"description\":\"JUKI JM-20 advanced multitask platform for larger through-hole components and L/XL boards, with laser lead detection and up to 55 mm component height.\",\"image\":\"http://localhost:3000/products/juki-jm-20.webp\",\"url\":\"http://localhost:3000/products/juki-jm-20\",\"brand\":{\"@type\":\"Brand\",\"name\":\"JUKI\"},\"manufacturer\":{\"@type\":\"Organization\",\"name\":\"JUKI Corporation\"},\"category\":\"Solution for Through Hole Automation\"}{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Products\",\"item\":\"http://localhost:3000/products\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"JM-20\"}]}Productschevron_rightJM-20verifiedJUKI · JM SeriesJM-20 Multitask PlatformAdvanced model for larger/heavier components and larger boards.Request an Enquiryarrow_forwardCompare ModelsProduct image reproduced from the JUKI JM Series brochure.OverviewLarger-board automation for heavier componentsThe JM-20 is the advanced model in the JM Series, built for larger boards, heavier PCBs up to 4 kg and components up to 55 mm. It is available in L-size and XL-size board configurations.Like the JM-10, it combines AI, SMT and MI component handling on one platform. The laser sensor measures the component body and lead tips, and the component detection function monitors pick, fall and release to reduce defects.Board size (double clamp, XL)800 × 560 mmComponent height28 mm / 55 mmPlacement accuracy (laser)±0.05 mmMass (approximately)1,760–1,985 kgCapabilitiesEngineered for Automated InsertionLaser measurement and component detection are central to the JM Series, alongside a wide choice of feeders and options.center_focus_strongLaser lead detectionThe laser sensor measures the component body and lead tips for accurate insertion.fact_checkComponent detectionConfirms the correct part is picked, detects a fall before placement and checks release on the board.straightenL-size and XL-size boardsSingle-clamp boards up to 410 × 560 mm and double-clamp boards up to 800 × 560 mm with the long-board option.scaleHeavier componentsHandles PCBs up to 4 kg and component heights up to 55 mm.view_weekWide feeder varietyTape, stick, radial, axial, tray and bulk feeders, with custom feeders available.publicGlobal supportBacked by JUKI's worldwide support network and customization response.SpecificationsJM-20 Technical SpecificationsValues are reproduced from the JUKI JM Series brochure (Aug-2013 / Rev.02). Optional items carry the brochure footnotes.Scroll horizontally to see every column.JM-20 specification tableSpecificationL-size boardXL-size boardBoard & Component HandlingBoard size — single clamp410 × 360 mm410 × 560 mmBoard size — double clamp800 × 360 mm*1800 × 560 mm*1PCB weightMax. 4 kgComponent height28 mm / 55 mmComponent size — laser recognition0603 ~ □50 mmComponent size — vision recognition (54 mm camera)*2□3 mm ~ □50 mmComponent size — vision recognition (27 mm camera)*21005 ~ □24 mmSpeed & AccuracyInsertion and placement speed figures are stated for component height 28 mm.*3Insertion speed — vacuum (JUKI condition)0.8 sec/partInsertion speed — gripper (JUKI condition)1.3 sec/partPlacement speed — chip (optimal)15,500 CPH*2Placement speed — IC4,200 CPH*2Placement accuracy — laser recognition±0.05 mm (3σ)Placement accuracy — vision recognition*2±0.04 mmUtilities & InstallationResidual number of components controlOptional*2Power supply200 to 415 VAC 3-phaseApparent power2.0 kVACircuit breakerOptional*2Operation air pressure0.5 ± 0.05 MPaAir consumption50 L/minVacuum pumpStandardConveyor height900 mm (950 mm optional)Machine dimensions (W × D × H)*41,500 × 1,657 × 1,550 mm1,500 × 1,892 × 1,550 mmMass (approximately)1,760 kg1,985 kg*1 Requires long PWB option (indexes PWB twice).*2 Optional specification.*3 For component height 28 mm.*4 Dimensions of machine described are for conveyor height 900 mm.OptionsConfiguration OptionsThe brochure options matrix is shown in full so both JM models can be compared side by side.Scroll horizontally to see every column.Available options for the JM-10 and JM-20OptionJM-10JM-20This modelATC 6–6add_circleOptional—Not applicableATC 10–12—Not applicableadd_circleOptionalCheck nozzle base*1—Not applicableadd_circleOptionalC-ATC (ATC for chuck nozzle)—Not applicableadd_circleOptionalRear side operation unit—Not applicableadd_circleOptionalConveyor extension 150 mm—Not applicableadd_circleOptionalConveyor extension 250 mm—Not applicableadd_circleOptionalConveyor guide 100 mmadd_circleOptional—Not applicableThree-color signal light (with buzzer)add_circleOptionaladd_circleOptionalVacuum pumpadd_circleOptionalcheck_circleStandardMain line filteradd_circleOptionaladd_circleOptionalCircuit breakeradd_circleOptionaladd_circleOptionalConveyor height 950 mmadd_circleOptionaladd_circleOptionalPlacement force control—Not applicableadd_circleOptionalLong board support—Not applicablecheck_circleStandardVision centering system (54 mm view camera)add_circleOptionaladd_circleOptionalVision centering system (27 mm view camera)add_circleOptionaladd_circleOptionalSMT feeder version bank (selectable front and/or rear)—Not applicableadd_circleOptionalSMT connector bracket—Not applicableadd_circleOptionalMI Line Optimizer*2add_circleOptionaladd_circleOptionalResidual number of components controladd_circleOptionaladd_circleOptional*1 For the chuck nozzle, separate custom parts will be required.*2 This option is available for line control optimization.Standard = included with the model; Optional = available as an option; — = not applicable to that model.Feeder CapacityFeeder CapacityMaximum applicable number of the same feeder, with front and rear combined.Scroll horizontally to see every column.Maximum feeder capacity for the JM-10 and JM-20Feeder typeJM-10JM-20This modelTape feeder (8 mm tape)6080Radial feeder MRF-S2026Radial feeder MRF-L1420Axial feeder MAF-S1622Axial feeder MAF-L1216Stick feeder1216Bowl feeder MBF*11–2—Bowl feeder MBF-C*412Bowl feeder MBF-L*422Tray holder TRS (full)*212Matrix tray server MTS*211*1 Customization possible.*2 Please contact our sales person for tray specification detail.*3 Max. applicable number of same feeders (front and rear total).*4 Max. 2 units for an MBF bank, max. 1 unit for a mechanical bank.*5 Applicable only on front side.*6 Applicable only on rear side.Also in the JM SeriesJM-10Compact model for applications with smaller components.View JM-10arrow_forwardCompare ModelsEnquire About the JM-20Request a JM-20 EnquiryTell Hi-Tech SMT about your boards, components and production targets. We'll confirm the right JM-20 configuration and options with you.check_circleBoard size, panelisation and component mix.check_circleThrough-hole, odd-form and SMD component counts.check_circleOptions, feeders or line integration you are considering.Full name *Company(optional)Work email *Phone(optional)Enquiry type *Select an enquiry typeNew SMT lineLine expansionTechnology upgradeProduct enquiryTechnical supportOtherexpand_moreA specific machine, option or feeder.Product of interestprecision_manufacturingJM-20 — JM SeriesYour requirements *Tell us about the boards, components and options you are considering.I agree to be contacted by Hi-Tech SMT Systems about this enquiry. *Send Product Enquiryarrow_forwardYour details are used only to respond to this enquiry.Company website",
+      "images": [
+        {
+          "loaded": true,
+          "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-20.webp&w=3840&q=75"
+        },
+        {
+          "loaded": true,
+          "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-20.webp&w=3840&q=75"
+        }
+      ],
+      "url": "/products/juki-jm-20",
+      "viewport": 390,
+      "consoleErrors": [],
+      "badResponses": [],
+      "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-product-390-390.png"
+    },
+    "submit-contact": {
+      "url": "/contact-us?type=technology-upgrade",
+      "variant": "contact",
+      "consoleErrors": [],
+      "validation": {
+        "alert": "errorPlease check the highlighted fields and try again.",
+        "errorCount": 4,
+        "hasSuccess": false
+      },
+      "success": {
+        "reference": "ENQ-HYGU2R9A",
+        "hasResetButton": true,
+        "productShown": false
+      },
+      "reset": {
+        "formBack": true,
+        "nameValue": "",
+        "successGone": true
+      }
+    },
+    "submit-discuss": {
+      "url": "/discuss-project?type=line-expansion",
+      "variant": "discuss",
+      "consoleErrors": [],
+      "success": {
+        "reference": "ENQ-HYHQ9S5F",
+        "hasResetButton": true,
+        "productShown": false
+      }
+    },
+    "submit-product": {
+      "url": "/products/juki-jm-20",
+      "variant": "product",
+      "consoleErrors": [],
+      "success": {
+        "reference": "ENQ-HYIEB27Q",
+        "hasResetButton": true,
+        "productShown": true
+      }
+    },
+    "anchor-contact": {
+      "linkHref": "#enquiry-form",
+      "found": true,
+      "top": 96,
+      "hasForm": true,
+      "hash": "#enquiry-form",
+      "scrollY": 464
+    },
+    "anchor-product": {
+      "linkHref": "#enquiry",
+      "found": true,
+      "top": 96,
+      "hasForm": true,
+      "hash": "#enquiry",
+      "scrollY": 6770
+    }
+  },
+  "api": {
+    "valid": {
+      "status": 201,
+      "json": {
+        "ok": true,
+        "reference": "ENQ-HYLW3PJ3"
+      }
+    },
+    "invalid": {
+      "status": 422,
+      "json": {
+        "ok": false,
+        "error": "Please check the highlighted fields and try again.",
+        "errors": {
+          "email": "Please enter a valid email address."
+        }
+      }
+    },
+    "honeypot": {
+      "status": 200,
+      "json": {
+        "ok": true,
+        "reference": null
+      }
+    },
+    "wrongContentType": {
+      "status": 415,
+      "json": {
+        "ok": false,
+        "error": "Expected a JSON request body."
+      }
+    },
+    "badOrigin": {
+      "status": 403,
+      "json": {
+        "ok": false,
+        "error": "This request could not be verified."
+      }
+    },
+    "unknownProduct": {
+      "status": 422,
+      "json": {
+        "ok": false,
+        "error": "Please check the highlighted fields and try again.",
+        "errors": {
+          "product": "Please choose a product from the list."
+        }
+      }
+    },
+    "getMethod": {
+      "status": 405
+    }
+  },
+  "rateLimit": {
+    "statuses": [
+      201,
+      201,
+      201,
+      201,
+      201,
+      201,
+      201,
+      201,
+      201,
+      201,
+      429,
+      429,
+      429,
+      429,
+      429,
+      429
+    ],
+    "sawCreated": true,
+    "sawLimited": true
+  }
+}

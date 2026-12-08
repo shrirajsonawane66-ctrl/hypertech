@@ -1,0 +1,1033 @@
+{
+  "index-1440": {
+    "title": "Solutions | Hi-Tech SMT Systems",
+    "description": "SMT line solutions, through-hole automation and smart component storage from Hi-Tech SMT Systems.",
+    "canonical": "http://localhost:3000/solutions",
+    "activeNav": "Solutionsexpand_more",
+    "headings": {
+      "h1": "Three Focused Pathways for Electronics Manufacturing",
+      "h2": [
+        "Choose Your Starting Point",
+        "High Quality SMT Line Solutions",
+        "Solution for Through Hole Automation",
+        "Solution for Smart Component Storage System",
+        "Not Sure Which Solution Fits?"
+      ]
+    },
+    "breadcrumb": [],
+    "document": {
+      "scrollWidth": 1440,
+      "scrollHeight": 2312
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 1440,
+        "height": 480
+      },
+      "h1": {
+        "x": 104,
+        "y": 212,
+        "width": 896,
+        "height": 96
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 384,
+        "alt": ""
+      }
+    ],
+    "productCards": [
+      {
+        "name": null,
+        "href": null
+      },
+      {
+        "name": null,
+        "href": null
+      },
+      {
+        "name": null,
+        "href": null
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Discuss Your Projectarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "View Products",
+        "href": "/products"
+      },
+      {
+        "text": "Explore Solutionarrow_forward",
+        "href": "/solutions/high-quality-smt-line-solutions"
+      },
+      {
+        "text": "Explore Solutionarrow_forward",
+        "href": "/solutions/through-hole-automation"
+      },
+      {
+        "text": "Explore Solutionarrow_forward",
+        "href": "/solutions/smart-component-storage"
+      },
+      {
+        "text": "Discuss Your Projectarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=xW2noHku9rTtyUJzdUxD2' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=xW2noHku9rTtyUJzdUxD2' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=xW2noHku9rTtyUJzdUxD2' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+    ],
+    "badResponses": [],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-solutions-index-1440.png"
+  },
+  "index-390": {
+    "title": "Solutions | Hi-Tech SMT Systems",
+    "description": "SMT line solutions, through-hole automation and smart component storage from Hi-Tech SMT Systems.",
+    "canonical": "http://localhost:3000/solutions",
+    "activeNav": "Solutionsexpand_more",
+    "headings": {
+      "h1": "Three Focused Pathways for Electronics Manufacturing",
+      "h2": [
+        "Choose Your Starting Point",
+        "High Quality SMT Line Solutions",
+        "Solution for Through Hole Automation",
+        "Solution for Smart Component Storage System",
+        "Not Sure Which Solution Fits?"
+      ]
+    },
+    "breadcrumb": [],
+    "document": {
+      "scrollWidth": 390,
+      "scrollHeight": 4213
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 608
+      },
+      "h1": {
+        "x": 24,
+        "y": 170,
+        "width": 342,
+        "height": 180
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 312,
+        "alt": ""
+      }
+    ],
+    "productCards": [
+      {
+        "name": null,
+        "href": null
+      },
+      {
+        "name": null,
+        "href": null
+      },
+      {
+        "name": null,
+        "href": null
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Discuss Your Projectarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "View Products",
+        "href": "/products"
+      },
+      {
+        "text": "Explore Solutionarrow_forward",
+        "href": "/solutions/high-quality-smt-line-solutions"
+      },
+      {
+        "text": "Explore Solutionarrow_forward",
+        "href": "/solutions/through-hole-automation"
+      },
+      {
+        "text": "Explore Solutionarrow_forward",
+        "href": "/solutions/smart-component-storage"
+      },
+      {
+        "text": "Discuss Your Projectarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=-uoN90hC2GJT9Q3cciV9p' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=-uoN90hC2GJT9Q3cciV9p' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=-uoN90hC2GJT9Q3cciV9p' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=-uoN90hC2GJT9Q3cciV9p' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+    ],
+    "badResponses": [],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-solutions-index-390.png"
+  },
+  "smt-1440": {
+    "title": "High Quality SMT Line Solutions | Hi-Tech SMT Systems",
+    "description": "SMT line planning, equipment selection and integration support from Hi-Tech SMT Systems for electronics manufacturers.",
+    "canonical": "http://localhost:3000/solutions/high-quality-smt-line-solutions",
+    "activeNav": "Solutionsexpand_more",
+    "headings": {
+      "h1": "High Quality SMT Line Solutions",
+      "h2": [
+        "A line built around your product mix",
+        "Production Problems This Addresses",
+        "Other Solution Categories",
+        "Ready to Discuss SMT Line Solutions?"
+      ]
+    },
+    "breadcrumb": [
+      "Solutions",
+      "chevron_right",
+      "SMT Line Solutions"
+    ],
+    "document": {
+      "scrollWidth": 1440,
+      "scrollHeight": 2365
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 1440,
+        "height": 480
+      },
+      "h1": {
+        "x": 104,
+        "y": 228,
+        "width": 896,
+        "height": 48
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 384,
+        "alt": ""
+      }
+    ],
+    "productCards": [],
+    "mainLinks": [
+      {
+        "text": "Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "Discuss This Solutionarrow_forward",
+        "href": "/contact-us?type=new-smt-line"
+      },
+      {
+        "text": "All Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "settings_input_componentThrough-Hole AutomationAutomated insertion solutions that replace manual through-hole work with repeatable, high-quality placement.arrow_forward",
+        "href": "/solutions/through-hole-automation"
+      },
+      {
+        "text": "inventory_2Smart Component StorageOrganised, traceable component storage designed to protect inventory and keep production lines supplied.arrow_forward",
+        "href": "/solutions/smart-component-storage"
+      },
+      {
+        "text": "Request a Consultationarrow_forward",
+        "href": "/contact-us?type=new-smt-line"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=E8Mml2p3GFgr5fYl-OeuQ' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=E8Mml2p3GFgr5fYl-OeuQ' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=E8Mml2p3GFgr5fYl-OeuQ' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+    ],
+    "badResponses": [],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-solutions-smt-1440.png"
+  },
+  "smt-390": {
+    "title": "High Quality SMT Line Solutions | Hi-Tech SMT Systems",
+    "description": "SMT line planning, equipment selection and integration support from Hi-Tech SMT Systems for electronics manufacturers.",
+    "canonical": "http://localhost:3000/solutions/high-quality-smt-line-solutions",
+    "activeNav": "Solutionsexpand_more",
+    "headings": {
+      "h1": "High Quality SMT Line Solutions",
+      "h2": [
+        "A line built around your product mix",
+        "Production Problems This Addresses",
+        "Other Solution Categories",
+        "Ready to Discuss SMT Line Solutions?"
+      ]
+    },
+    "breadcrumb": [
+      "Solutions",
+      "chevron_right",
+      "SMT Line Solutions"
+    ],
+    "document": {
+      "scrollWidth": 390,
+      "scrollHeight": 4417
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 642
+      },
+      "h1": {
+        "x": 24,
+        "y": 210,
+        "width": 342,
+        "height": 90
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 312,
+        "alt": ""
+      }
+    ],
+    "productCards": [],
+    "mainLinks": [
+      {
+        "text": "Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "Discuss This Solutionarrow_forward",
+        "href": "/contact-us?type=new-smt-line"
+      },
+      {
+        "text": "All Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "settings_input_componentThrough-Hole AutomationAutomated insertion solutions that replace manual through-hole work with repeatable, high-quality placement.arrow_forward",
+        "href": "/solutions/through-hole-automation"
+      },
+      {
+        "text": "inventory_2Smart Component StorageOrganised, traceable component storage designed to protect inventory and keep production lines supplied.arrow_forward",
+        "href": "/solutions/smart-component-storage"
+      },
+      {
+        "text": "Request a Consultationarrow_forward",
+        "href": "/contact-us?type=new-smt-line"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=lF2peTGClFBH2DKVS0L2z' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=lF2peTGClFBH2DKVS0L2z' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=lF2peTGClFBH2DKVS0L2z' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=lF2peTGClFBH2DKVS0L2z' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+    ],
+    "badResponses": [],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-solutions-smt-390.png"
+  },
+  "through-hole-1440": {
+    "title": "Through Hole Automation — JUKI JM Series | Hi-Tech SMT Systems",
+    "description": "JUKI JM-10 and JM-20 automated insertion platforms for through-hole and odd-form components, supplied with Hi-Tech SMT engineering support.",
+    "canonical": "http://localhost:3000/solutions/through-hole-automation",
+    "activeNav": "Solutionsexpand_more",
+    "headings": {
+      "h1": "Solution for Through Hole Automation",
+      "h2": [
+        "How the JM Series automates insertion",
+        "Production Problems This Addresses",
+        "Products for Through-Hole Automation",
+        "Other Solution Categories",
+        "Ready to Discuss Through-Hole Automation?"
+      ]
+    },
+    "breadcrumb": [
+      "Solutions",
+      "chevron_right",
+      "Through-Hole Automation"
+    ],
+    "document": {
+      "scrollWidth": 1440,
+      "scrollHeight": 3215
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 1440,
+        "height": 480
+      },
+      "h1": {
+        "x": 104,
+        "y": 242,
+        "width": 896,
+        "height": 48
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 384,
+        "alt": ""
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 720,
+        "alt": "JUKI JM-10 compact automated insertion machine from the JM Series brochure"
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 720,
+        "alt": "JUKI JM-20 advanced automated insertion machine from the JM Series brochure"
+      }
+    ],
+    "productCards": [
+      {
+        "name": "JM-10",
+        "href": "/products/juki-jm-10"
+      },
+      {
+        "name": "JM-20",
+        "href": "/products/juki-jm-20"
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "Discuss This Solutionarrow_forward",
+        "href": "/contact-us?type=product-enquiry"
+      },
+      {
+        "text": "View JM Products",
+        "href": "/products"
+      },
+      {
+        "text": "View Detailsarrow_forward",
+        "href": "/products/juki-jm-10"
+      },
+      {
+        "text": "Request Enquiry",
+        "href": "/products/juki-jm-10#enquiry"
+      },
+      {
+        "text": "View Detailsarrow_forward",
+        "href": "/products/juki-jm-20"
+      },
+      {
+        "text": "Request Enquiry",
+        "href": "/products/juki-jm-20#enquiry"
+      },
+      {
+        "text": "View All Productsarrow_forward",
+        "href": "/products"
+      },
+      {
+        "text": "precision_manufacturingSMT Line SolutionsEnd-to-end SMT line planning, equipment selection and integration for electronics manufacturers.arrow_forward",
+        "href": "/solutions/high-quality-smt-line-solutions"
+      },
+      {
+        "text": "inventory_2Smart Component StorageOrganised, traceable component storage designed to protect inventory and keep production lines supplied.arrow_forward",
+        "href": "/solutions/smart-component-storage"
+      },
+      {
+        "text": "Request a Consultationarrow_forward",
+        "href": "/contact-us?type=product-enquiry"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=jrWsOehVFOQlSyv__71Fj' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=jrWsOehVFOQlSyv__71Fj' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=jrWsOehVFOQlSyv__71Fj' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=jrWsOehVFOQlSyv__71Fj' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+    ],
+    "badResponses": [],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-solutions-through-hole-1440.png"
+  },
+  "through-hole-390": {
+    "title": "Through Hole Automation — JUKI JM Series | Hi-Tech SMT Systems",
+    "description": "JUKI JM-10 and JM-20 automated insertion platforms for through-hole and odd-form components, supplied with Hi-Tech SMT engineering support.",
+    "canonical": "http://localhost:3000/solutions/through-hole-automation",
+    "activeNav": "Solutionsexpand_more",
+    "headings": {
+      "h1": "Solution for Through Hole Automation",
+      "h2": [
+        "How the JM Series automates insertion",
+        "Production Problems This Addresses",
+        "Products for Through-Hole Automation",
+        "Other Solution Categories",
+        "Ready to Discuss Through-Hole Automation?"
+      ]
+    },
+    "breadcrumb": [
+      "Solutions",
+      "chevron_right",
+      "Through-Hole Automation"
+    ],
+    "document": {
+      "scrollWidth": 390,
+      "scrollHeight": 5810
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 614
+      },
+      "h1": {
+        "x": 24,
+        "y": 210,
+        "width": 342,
+        "height": 90
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 312,
+        "alt": ""
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 390,
+        "alt": "JUKI JM-10 compact automated insertion machine from the JM Series brochure"
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 390,
+        "alt": "JUKI JM-20 advanced automated insertion machine from the JM Series brochure"
+      }
+    ],
+    "productCards": [
+      {
+        "name": "JM-10",
+        "href": "/products/juki-jm-10"
+      },
+      {
+        "name": "JM-20",
+        "href": "/products/juki-jm-20"
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "Discuss This Solutionarrow_forward",
+        "href": "/contact-us?type=product-enquiry"
+      },
+      {
+        "text": "View JM Products",
+        "href": "/products"
+      },
+      {
+        "text": "View Detailsarrow_forward",
+        "href": "/products/juki-jm-10"
+      },
+      {
+        "text": "Request Enquiry",
+        "href": "/products/juki-jm-10#enquiry"
+      },
+      {
+        "text": "View Detailsarrow_forward",
+        "href": "/products/juki-jm-20"
+      },
+      {
+        "text": "Request Enquiry",
+        "href": "/products/juki-jm-20#enquiry"
+      },
+      {
+        "text": "View All Productsarrow_forward",
+        "href": "/products"
+      },
+      {
+        "text": "precision_manufacturingSMT Line SolutionsEnd-to-end SMT line planning, equipment selection and integration for electronics manufacturers.arrow_forward",
+        "href": "/solutions/high-quality-smt-line-solutions"
+      },
+      {
+        "text": "inventory_2Smart Component StorageOrganised, traceable component storage designed to protect inventory and keep production lines supplied.arrow_forward",
+        "href": "/solutions/smart-component-storage"
+      },
+      {
+        "text": "Request a Consultationarrow_forward",
+        "href": "/contact-us?type=product-enquiry"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=CxVZIyx1r1jmOwePD1knV' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=CxVZIyx1r1jmOwePD1knV' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=CxVZIyx1r1jmOwePD1knV' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=CxVZIyx1r1jmOwePD1knV' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+    ],
+    "badResponses": [],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-solutions-through-hole-390.png"
+  },
+  "storage-1440": {
+    "title": "Smart Component Storage Solutions | Hi-Tech SMT Systems",
+    "description": "Smart component storage and material-handling solutions for electronics manufacturing, from Hi-Tech SMT Systems.",
+    "canonical": "http://localhost:3000/solutions/smart-component-storage",
+    "activeNav": "Solutionsexpand_more",
+    "headings": {
+      "h1": "Solution for Smart Component Storage System",
+      "h2": [
+        "Storage planned around production flow",
+        "Production Problems This Addresses",
+        "Other Solution Categories",
+        "Ready to Discuss Smart Component Storage?"
+      ]
+    },
+    "breadcrumb": [
+      "Solutions",
+      "chevron_right",
+      "Smart Component Storage"
+    ],
+    "document": {
+      "scrollWidth": 1440,
+      "scrollHeight": 2353
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 1440,
+        "height": 480
+      },
+      "h1": {
+        "x": 104,
+        "y": 218,
+        "width": 896,
+        "height": 96
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 384,
+        "alt": ""
+      }
+    ],
+    "productCards": [],
+    "mainLinks": [
+      {
+        "text": "Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "Discuss This Solutionarrow_forward",
+        "href": "/contact-us?type=product-enquiry"
+      },
+      {
+        "text": "All Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "precision_manufacturingSMT Line SolutionsEnd-to-end SMT line planning, equipment selection and integration for electronics manufacturers.arrow_forward",
+        "href": "/solutions/high-quality-smt-line-solutions"
+      },
+      {
+        "text": "settings_input_componentThrough-Hole AutomationAutomated insertion solutions that replace manual through-hole work with repeatable, high-quality placement.arrow_forward",
+        "href": "/solutions/through-hole-automation"
+      },
+      {
+        "text": "Request a Consultationarrow_forward",
+        "href": "/contact-us?type=product-enquiry"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=epdbUUvQQTT7O466nWKx1' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=epdbUUvQQTT7O466nWKx1' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=epdbUUvQQTT7O466nWKx1' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+    ],
+    "badResponses": [],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-solutions-storage-1440.png"
+  },
+  "storage-390": {
+    "title": "Smart Component Storage Solutions | Hi-Tech SMT Systems",
+    "description": "Smart component storage and material-handling solutions for electronics manufacturing, from Hi-Tech SMT Systems.",
+    "canonical": "http://localhost:3000/solutions/smart-component-storage",
+    "activeNav": "Solutionsexpand_more",
+    "headings": {
+      "h1": "Solution for Smart Component Storage System",
+      "h2": [
+        "Storage planned around production flow",
+        "Production Problems This Addresses",
+        "Other Solution Categories",
+        "Ready to Discuss Smart Component Storage?"
+      ]
+    },
+    "breadcrumb": [
+      "Solutions",
+      "chevron_right",
+      "Smart Component Storage"
+    ],
+    "document": {
+      "scrollWidth": 390,
+      "scrollHeight": 4282
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 659
+      },
+      "h1": {
+        "x": 24,
+        "y": 210,
+        "width": 342,
+        "height": 135
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 312,
+        "alt": ""
+      }
+    ],
+    "productCards": [],
+    "mainLinks": [
+      {
+        "text": "Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "Discuss This Solutionarrow_forward",
+        "href": "/contact-us?type=product-enquiry"
+      },
+      {
+        "text": "All Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "precision_manufacturingSMT Line SolutionsEnd-to-end SMT line planning, equipment selection and integration for electronics manufacturers.arrow_forward",
+        "href": "/solutions/high-quality-smt-line-solutions"
+      },
+      {
+        "text": "settings_input_componentThrough-Hole AutomationAutomated insertion solutions that replace manual through-hole work with repeatable, high-quality placement.arrow_forward",
+        "href": "/solutions/through-hole-automation"
+      },
+      {
+        "text": "Request a Consultationarrow_forward",
+        "href": "/contact-us?type=product-enquiry"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=0j144lYbtaoL5SOUTkWNR' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=0j144lYbtaoL5SOUTkWNR' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=0j144lYbtaoL5SOUTkWNR' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=0j144lYbtaoL5SOUTkWNR' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+    ],
+    "badResponses": [],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-solutions-storage-390.png"
+  },
+  "services-1440": {
+    "title": "Services | Hi-Tech SMT Systems",
+    "description": "SMT line planning, PCBA manufacturing support, equipment selection and project coordination from Hi-Tech SMT Systems.",
+    "canonical": "http://localhost:3000/services",
+    "activeNav": "Services",
+    "headings": {
+      "h1": "Engineering Support From Planning to Production",
+      "h2": [
+        "What We Help You Deliver",
+        "Need Support for a New or Existing Line?"
+      ]
+    },
+    "breadcrumb": [],
+    "document": {
+      "scrollWidth": 1440,
+      "scrollHeight": 2622
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 1440,
+        "height": 480
+      },
+      "h1": {
+        "x": 104,
+        "y": 212,
+        "width": 896,
+        "height": 96
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 384,
+        "alt": ""
+      }
+    ],
+    "productCards": [
+      {
+        "name": "SMT Production Line Planning & Consultation",
+        "href": null
+      },
+      {
+        "name": "Complete PCBA Manufacturing Solutions",
+        "href": null
+      },
+      {
+        "name": "Surface Mount Technology (SMT) Equipment",
+        "href": null
+      },
+      {
+        "name": "Through-Hole Assembly Solutions",
+        "href": null
+      },
+      {
+        "name": "Production Process Optimization",
+        "href": null
+      },
+      {
+        "name": "Factory Setup & Expansion Support",
+        "href": null
+      },
+      {
+        "name": "Technical Product Selection & Guidance",
+        "href": null
+      },
+      {
+        "name": "Project Coordination & Implementation",
+        "href": null
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Discuss Your Projectarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "Explore Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss Your Projectarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=SAj0zfiEFHQD0QYXpySsG' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=SAj0zfiEFHQD0QYXpySsG' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=SAj0zfiEFHQD0QYXpySsG' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+    ],
+    "badResponses": [],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-solutions-services-1440.png"
+  },
+  "services-390": {
+    "title": "Services | Hi-Tech SMT Systems",
+    "description": "SMT line planning, PCBA manufacturing support, equipment selection and project coordination from Hi-Tech SMT Systems.",
+    "canonical": "http://localhost:3000/services",
+    "activeNav": "Services",
+    "headings": {
+      "h1": "Engineering Support From Planning to Production",
+      "h2": [
+        "What We Help You Deliver",
+        "Need Support for a New or Existing Line?"
+      ]
+    },
+    "breadcrumb": [],
+    "document": {
+      "scrollWidth": 390,
+      "scrollHeight": 4955
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 535
+      },
+      "h1": {
+        "x": 24,
+        "y": 170,
+        "width": 342,
+        "height": 135
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 312,
+        "alt": ""
+      }
+    ],
+    "productCards": [
+      {
+        "name": "SMT Production Line Planning & Consultation",
+        "href": null
+      },
+      {
+        "name": "Complete PCBA Manufacturing Solutions",
+        "href": null
+      },
+      {
+        "name": "Surface Mount Technology (SMT) Equipment",
+        "href": null
+      },
+      {
+        "name": "Through-Hole Assembly Solutions",
+        "href": null
+      },
+      {
+        "name": "Production Process Optimization",
+        "href": null
+      },
+      {
+        "name": "Factory Setup & Expansion Support",
+        "href": null
+      },
+      {
+        "name": "Technical Product Selection & Guidance",
+        "href": null
+      },
+      {
+        "name": "Project Coordination & Implementation",
+        "href": null
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Discuss Your Projectarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "Explore Solutions",
+        "href": "/solutions"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss this servicearrow_forward",
+        "href": "/contact-us?type=technical-support"
+      },
+      {
+        "text": "Discuss Your Projectarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=5UX74LyCNZEJMW7M75J81' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=5UX74LyCNZEJMW7M75J81' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=5UX74LyCNZEJMW7M75J81' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE",
+      "WebSocket connection to 'ws://127.0.0.1:3000/_next/hmr?id=5UX74LyCNZEJMW7M75J81' failed: Error during WebSocket handshake: net::ERR_INVALID_HTTP_RESPONSE"
+    ],
+    "badResponses": [],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-solutions-services-390.png"
+  },
+  "unknownSlugStatus": 404
+}

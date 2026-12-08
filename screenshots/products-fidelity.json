@@ -1,0 +1,910 @@
+{
+  "index-1440": {
+    "title": "Products | Hi-Tech SMT Systems",
+    "description": "JUKI JM-10 and JM-20 multitask platforms for automated through-hole and odd-form insertion, with specifications reproduced from the manufacturer brochure.",
+    "canonical": "http://localhost:3000/products",
+    "activeNav": "Products",
+    "headings": {
+      "h1": "JUKI JM Series Multitask Platforms",
+      "h2": [
+        "Two Platforms, One Series",
+        "JM-10 and JM-20 at a Glance",
+        "Need Help Confirming the Right Model?"
+      ]
+    },
+    "breadcrumb": [],
+    "document": {
+      "scrollWidth": 1440,
+      "scrollHeight": 2861
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 1440,
+        "height": 480
+      },
+      "h1": {
+        "x": 104,
+        "y": 236,
+        "width": 896,
+        "height": 48
+      }
+    },
+    "h1Style": {
+      "fontSize": "48px",
+      "lineHeight": "48px",
+      "fontWeight": "400"
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 384,
+        "src": "/_next/image?url=%2Fplaceholders%2Ffacility-hero.webp&w=3840&q=75",
+        "alt": ""
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 720,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-10.webp&w=3840&q=75",
+        "alt": "JUKI JM-10 compact automated insertion machine from the JM Series brochure"
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 720,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-20.webp&w=3840&q=75",
+        "alt": "JUKI JM-20 advanced automated insertion machine from the JM Series brochure"
+      }
+    ],
+    "tables": [
+      {
+        "caption": "JM-10 and JM-20 headline specification comparison",
+        "rows": 8,
+        "firstRow": [
+          "Board size — single clamp",
+          "410 × 250 mm",
+          "410 × 360 mm (L) · 410 × 560 mm (XL)"
+        ],
+        "lastRow": [
+          "Mass (approximately)",
+          "1,000 kg",
+          "1,760–1,985 kg"
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1230
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Discuss Your Applicationarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "Through-Hole Automation",
+        "href": "/solutions/through-hole-automation"
+      },
+      {
+        "text": "View Detailsarrow_forward",
+        "href": "/products/juki-jm-10"
+      },
+      {
+        "text": "Request Enquiry",
+        "href": "/products/juki-jm-10#enquiry"
+      },
+      {
+        "text": "View Detailsarrow_forward",
+        "href": "/products/juki-jm-20"
+      },
+      {
+        "text": "Request Enquiry",
+        "href": "/products/juki-jm-20#enquiry"
+      },
+      {
+        "text": "JM-10arrow_outward",
+        "href": "/products/juki-jm-10"
+      },
+      {
+        "text": "JM-20arrow_outward",
+        "href": "/products/juki-jm-20"
+      },
+      {
+        "text": "Request an Enquiryarrow_forward",
+        "href": "/contact-us?type=product-enquiry"
+      },
+      {
+        "text": "Through-Hole Automation",
+        "href": "/solutions/through-hole-automation"
+      }
+    ],
+    "bodyText": "Skip to main content\nmemory\nHi-Tech SMT\nHome\nAbout Us\nProducts\nSolutions\nexpand_more\nServices\nContact Us\nDiscuss Your Project\nverified\nPRODUCT CATALOGUE\nJUKI JM Series Multitask Platforms\n\nTwo automated insertion platforms for through-hole and odd-form components — the compact JM-10 and the larger-board JM-20.\n\nDiscuss Your Application\narrow_forward\nThrough-Hole Automation\nAVAILABLE EQUIPMENT\nTwo Platforms, One Series\n\nBoth models combine auto insertion, SMT and manual-insertion component handling on a single multitask platform.\n\nThrough-Hole Automation\nJUKI JM SERIES\nJM-10\n\nA compact multitask platform for automating manual insertion of smaller through-hole and odd-form components, with laser lead detection and integrated component checks.\n\nView Details\narrow_forward\nRequest Enquiry\nThrough-Hole Automation\nJUKI JM SERIES\nJM-20\n\nAn advanced multitask platform for larger and heavier through-hole components and larger boards, combining auto insertion, SMT and manual-insertion handling.\n\nView Details\narrow_forward\nRequest Enquiry\nverified\n\nDetailed specifications, options and feeder capacities are published on each product page and reproduced from the supplied JUKI JM Series brochure (Aug-2013 / Rev.02). Confirm the final configuration with Hi-Tech SMT before ordering.\n\nCOMPARE\nJM-10 and JM-20 at a Glance\n\nHeadline differences between the compact model and the larger-board model.\n\nJM-10 and JM-20 headline specification comparison\nSPECIFICATION\tJM-10\narrow_outward\n\tJM-20\narrow_outward\n\nBoard size — single clamp\t410 × 250 mm\t410 × 360 mm (L) · 410 × 560 mm (XL)\nBoard size — double clamp\t—\t800 × 360 mm (L) · 800 × 560 mm (XL)\nPCB weight\tMax. 2 kg\tMax. 4 kg\nComponent height\t28 mm\t28 mm / 55 mm\nPlacement speed — chip\t17,500 CPH\t15,500 CPH\nPlacement accuracy — laser\t±0.05 mm (3σ)\t±0.05 mm (3σ)\nAir consumption\t345 L/min\t50 L/min\nMass (approximately)\t1,000 kg\t1,760–1,985 kg\nlightbulb\n\nChoosing between them: the JM-10 suits smaller components and M-size boards, while the JM-20 adds L-size and XL-size board handling, PCBs up to 4 kg and component heights up to 55 mm.\n\nengineering\nNeed Help Confirming the Right Model?\n\nShare your boards, components and production targets with Hi-Tech SMT. We'll help you compare the JM-10 and JM-20 and confirm the options that fit.\n\nRequest an Enquiry\narrow_forward\nThrough-Hole Automation\nmemory\nHi-Tech SMT\n\nAdvanced Surface Mount Technology and PCBA enterprise solutions engineered for precision manufacturing.\n\nNavigation\nProducts\nSolutions\nServices\nAbout Us\nCompliance\nPrivacy Policy\nTerms of Service\nJUKI Association\nGlobal Association\n\nAssociated with JUKI Corporation, Japan.\n\n© 2026 Hi-Tech SMT Systems. All rights reserved.\n\nSupport\nSecurity\nContact",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "badResponses": [
+      "404 http://127.0.0.1:3000/contact-us?_rsc=RfWpbQVJ6hAD6NNn",
+      "404 http://127.0.0.1:3000/discuss-project?_rsc=RfWpbQVJ6hAD6NNn",
+      "404 http://127.0.0.1:3000/contact-us?type=product-enquiry&_rsc=RfWpbQVJ6hAD6NNn",
+      "404 http://127.0.0.1:3000/privacy-policy?_rsc=RfWpbQVJ6hAD6NNn",
+      "404 http://127.0.0.1:3000/terms?_rsc=RfWpbQVJ6hAD6NNn"
+    ],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-products-index-1440.png"
+  },
+  "index-390": {
+    "title": "Products | Hi-Tech SMT Systems",
+    "description": "JUKI JM-10 and JM-20 multitask platforms for automated through-hole and odd-form insertion, with specifications reproduced from the manufacturer brochure.",
+    "canonical": "http://localhost:3000/products",
+    "activeNav": "Products",
+    "headings": {
+      "h1": "JUKI JM Series Multitask Platforms",
+      "h2": [
+        "Two Platforms, One Series",
+        "JM-10 and JM-20 at a Glance",
+        "Need Help Confirming the Right Model?"
+      ]
+    },
+    "breadcrumb": [],
+    "document": {
+      "scrollWidth": 390,
+      "scrollHeight": 4562
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 518
+      },
+      "h1": {
+        "x": 24,
+        "y": 170,
+        "width": 342,
+        "height": 90
+      }
+    },
+    "h1Style": {
+      "fontSize": "36px",
+      "lineHeight": "45px",
+      "fontWeight": "400"
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 312,
+        "src": "/_next/image?url=%2Fplaceholders%2Ffacility-hero.webp&w=3840&q=75",
+        "alt": ""
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 390,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-10.webp&w=3840&q=75",
+        "alt": "JUKI JM-10 compact automated insertion machine from the JM Series brochure"
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 390,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-20.webp&w=3840&q=75",
+        "alt": "JUKI JM-20 advanced automated insertion machine from the JM Series brochure"
+      }
+    ],
+    "tables": [
+      {
+        "caption": "JM-10 and JM-20 headline specification comparison",
+        "rows": 8,
+        "firstRow": [
+          "Board size — single clamp",
+          "410 × 250 mm",
+          "410 × 360 mm (L) · 410 × 560 mm (XL)"
+        ],
+        "lastRow": [
+          "Mass (approximately)",
+          "1,000 kg",
+          "1,760–1,985 kg"
+        ],
+        "scrollWidth": 720,
+        "clientWidth": 340
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Discuss Your Applicationarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "Through-Hole Automation",
+        "href": "/solutions/through-hole-automation"
+      },
+      {
+        "text": "View Detailsarrow_forward",
+        "href": "/products/juki-jm-10"
+      },
+      {
+        "text": "Request Enquiry",
+        "href": "/products/juki-jm-10#enquiry"
+      },
+      {
+        "text": "View Detailsarrow_forward",
+        "href": "/products/juki-jm-20"
+      },
+      {
+        "text": "Request Enquiry",
+        "href": "/products/juki-jm-20#enquiry"
+      },
+      {
+        "text": "JM-10arrow_outward",
+        "href": "/products/juki-jm-10"
+      },
+      {
+        "text": "JM-20arrow_outward",
+        "href": "/products/juki-jm-20"
+      },
+      {
+        "text": "Request an Enquiryarrow_forward",
+        "href": "/contact-us?type=product-enquiry"
+      },
+      {
+        "text": "Through-Hole Automation",
+        "href": "/solutions/through-hole-automation"
+      }
+    ],
+    "bodyText": "Skip to main content\nmemory\nHi-Tech SMT\nmenu\nverified\nPRODUCT CATALOGUE\nJUKI JM Series Multitask Platforms\n\nTwo automated insertion platforms for through-hole and odd-form components — the compact JM-10 and the larger-board JM-20.\n\nDiscuss Your Application\narrow_forward\nThrough-Hole Automation\nAVAILABLE EQUIPMENT\nTwo Platforms, One Series\n\nBoth models combine auto insertion, SMT and manual-insertion component handling on a single multitask platform.\n\nThrough-Hole Automation\nJUKI JM SERIES\nJM-10\n\nA compact multitask platform for automating manual insertion of smaller through-hole and odd-form components, with laser lead detection and integrated component checks.\n\nView Details\narrow_forward\nRequest Enquiry\nThrough-Hole Automation\nJUKI JM SERIES\nJM-20\n\nAn advanced multitask platform for larger and heavier through-hole components and larger boards, combining auto insertion, SMT and manual-insertion handling.\n\nView Details\narrow_forward\nRequest Enquiry\nverified\n\nDetailed specifications, options and feeder capacities are published on each product page and reproduced from the supplied JUKI JM Series brochure (Aug-2013 / Rev.02). Confirm the final configuration with Hi-Tech SMT before ordering.\n\nCOMPARE\nJM-10 and JM-20 at a Glance\n\nHeadline differences between the compact model and the larger-board model.\n\nScroll horizontally to see every column.\n\nJM-10 and JM-20 headline specification comparison\nSPECIFICATION\tJM-10\narrow_outward\n\tJM-20\narrow_outward\n\nBoard size — single clamp\t410 × 250 mm\t410 × 360 mm (L) · 410 × 560 mm (XL)\nBoard size — double clamp\t—\t800 × 360 mm (L) · 800 × 560 mm (XL)\nPCB weight\tMax. 2 kg\tMax. 4 kg\nComponent height\t28 mm\t28 mm / 55 mm\nPlacement speed — chip\t17,500 CPH\t15,500 CPH\nPlacement accuracy — laser\t±0.05 mm (3σ)\t±0.05 mm (3σ)\nAir consumption\t345 L/min\t50 L/min\nMass (approximately)\t1,000 kg\t1,760–1,985 kg\nlightbulb\n\nChoosing between them: the JM-10 suits smaller components and M-size boards, while the JM-20 adds L-size and XL-size board handling, PCBs up to 4 kg and component heights up to 55 mm.\n\nengineering\nNeed Help Confirming the Right Model?\n\nShare your boards, components and production targets with Hi-Tech SMT. We'll help you compare the JM-10 and JM-20 and confirm the options that fit.\n\nRequest an Enquiry\narrow_forward\nThrough-Hole Automation\nmemory\nHi-Tech SMT\n\nAdvanced Surface Mount Technology and PCBA enterprise solutions engineered for precision manufacturing.\n\nNavigation\nProducts\nSolutions\nServices\nAbout Us\nCompliance\nPrivacy Policy\nTerms of Service\nJUKI Association\nGlobal Association\n\nAssociated with JUKI Corporation, Japan.\n\n© 2026 Hi-Tech SMT Systems. All rights reserved.\n\nSupport\nSecurity\nContact",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "badResponses": [
+      "404 http://127.0.0.1:3000/discuss-project?_rsc=RfWpbQVJ6hAD6NNn",
+      "404 http://127.0.0.1:3000/contact-us?type=product-enquiry&_rsc=RfWpbQVJ6hAD6NNn",
+      "404 http://127.0.0.1:3000/contact-us?_rsc=RfWpbQVJ6hAD6NNn",
+      "404 http://127.0.0.1:3000/privacy-policy?_rsc=RfWpbQVJ6hAD6NNn",
+      "404 http://127.0.0.1:3000/terms?_rsc=RfWpbQVJ6hAD6NNn"
+    ],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-products-index-390.png"
+  },
+  "jm-10-1440": {
+    "title": "JUKI JM-10 Multitask Platform | Hi-Tech SMT Systems",
+    "description": "JUKI JM-10 compact multitask platform for automated through-hole and odd-form insertion, with laser lead detection and a 410 × 250 mm board range.",
+    "canonical": "http://localhost:3000/products/juki-jm-10",
+    "activeNav": "Products",
+    "headings": {
+      "h1": "JM-10 Multitask Platform",
+      "h2": [
+        "Compact automation for smaller components",
+        "Engineered for Automated Insertion",
+        "JM-10 Technical Specifications",
+        "Configuration Options",
+        "Feeder Capacity",
+        "JM-20",
+        "Enquire About the JM-10"
+      ]
+    },
+    "breadcrumb": [
+      "Products",
+      "chevron_right",
+      "JM-10"
+    ],
+    "document": {
+      "scrollWidth": 1440,
+      "scrollHeight": 7562
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 1440,
+        "height": 480
+      },
+      "h1": {
+        "x": 104,
+        "y": 270,
+        "width": 896,
+        "height": 48
+      }
+    },
+    "h1Style": {
+      "fontSize": "48px",
+      "lineHeight": "48px",
+      "fontWeight": "400"
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 900,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-10.webp&w=3840&q=75",
+        "alt": ""
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 450,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-10.webp&w=3840&q=75",
+        "alt": "JUKI JM-10 compact automated insertion machine from the JM Series brochure"
+      }
+    ],
+    "tables": [
+      {
+        "caption": "JM-10 specification table",
+        "rows": 26,
+        "firstRow": [
+          "Board & Component Handling",
+          "Speed & AccuracyInsertion and placement speed figures are stated for component height 28 mm.*3",
+          "Utilities & Installation"
+        ],
+        "lastRow": [
+          "Component size — vision recognition (27 mm camera)*2",
+          "1005 ~ □24 mm",
+          "Placement accuracy — vision recognition*2",
+          "±0.04 mm",
+          "Mass (approximately)",
+          "1,000 kg"
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1230
+      },
+      {
+        "caption": "Available options for the JM-10 and JM-20",
+        "rows": 21,
+        "firstRow": [
+          "ATC 6–6",
+          "add_circleOptional",
+          "—Not applicable"
+        ],
+        "lastRow": [
+          "Residual number of components control",
+          "add_circleOptional",
+          "add_circleOptional"
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1230
+      },
+      {
+        "caption": "Maximum feeder capacity for the JM-10 and JM-20",
+        "rows": 11,
+        "firstRow": [
+          "Tape feeder (8 mm tape)",
+          "60",
+          "80"
+        ],
+        "lastRow": [
+          "Matrix tray server MTS*2",
+          "1",
+          "1"
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1230
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Products",
+        "href": "/products"
+      },
+      {
+        "text": "Request an Enquiryarrow_forward",
+        "href": "#enquiry"
+      },
+      {
+        "text": "Compare Models",
+        "href": "/products"
+      },
+      {
+        "text": "View JM-20arrow_forward",
+        "href": "/products/juki-jm-20"
+      },
+      {
+        "text": "Compare Models",
+        "href": "/products"
+      },
+      {
+        "text": "Request an Enquiryarrow_forward",
+        "href": "/contact-us?type=product-enquiry&product=juki-jm-10"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "bodyText": "Skip to main content\nmemory\nHi-Tech SMT\nHome\nAbout Us\nProducts\nSolutions\nexpand_more\nServices\nContact Us\nDiscuss Your Project\nProducts\nchevron_right\nJM-10\nverified\nJUKI · JM SERIES\nJM-10 Multitask Platform\n\nCompact model for applications with smaller components.\n\nRequest an Enquiry\narrow_forward\nCompare Models\n\nProduct image reproduced from the JUKI JM Series brochure.\n\nOVERVIEW\nCompact automation for smaller components\n\nThe JM-10 brings automated insertion to products that would otherwise depend on manual through-hole work. It is the compact model in the JM Series, intended for applications with smaller components and M-size boards.\n\nAuto insertion (AI), surface-mount (SMT) and manual-insertion (MI) components can be handled on one platform. A laser sensor measures the component body and lead tips before insertion, while the component detection function monitors pick, fall and release.\n\nBOARD SIZE (SINGLE CLAMP)\n410 × 250 mm\nCOMPONENT HEIGHT\n28 mm\nPLACEMENT ACCURACY (LASER)\n±0.05 mm\nMASS (APPROXIMATELY)\n1,000 kg\nCAPABILITIES\nEngineered for Automated Insertion\n\nLaser measurement and component detection are central to the JM Series, alongside a wide choice of feeders and options.\n\ncenter_focus_strong\nLaser lead detection\n\nThe laser sensor measures the component body and lead tips for accurate insertion.\n\nfact_check\nComponent detection\n\nConfirms the correct part is picked, detects a fall before placement and checks release on the board.\n\nprecision_manufacturing\nMixed-technology handling\n\nAuto insertion, SMT and manual-insertion components on a single multitask platform.\n\nview_week\nWide feeder variety\n\nTape, stick, radial, axial, tray and bulk feeders, with custom feeders available.\n\npublic\nGlobal support\n\nBacked by JUKI's worldwide support network and customization response.\n\nstraighten\nCompact footprint\n\nM-size board handling (410 × 250 mm single clamp) and a 1,000 kg installed mass.\n\nSPECIFICATIONS\nJM-10 Technical Specifications\n\nValues are reproduced from the JUKI JM Series brochure (Aug-2013 / Rev.02). Optional items carry the brochure footnotes.\n\nJM-10 specification table\nSPECIFICATION\t\nM-SIZE BOARD\n\nBOARD & COMPONENT HANDLING\nBoard size — single clamp\t410 × 250 mm\nBoard size — double clamp\t—\nPCB weight\tMax. 2 kg\nComponent height\t28 mm\nComponent size — laser recognition\t0603 ~ □33.5 mm\nComponent size — vision recognition (54 mm camera)*2\t□3 mm ~ □33.5 mm\nComponent size — vision recognition (27 mm camera)*2\t1005 ~ □24 mm\nSPEED & ACCURACYInsertion and placement speed figures are stated for component height 28 mm.*3\nInsertion speed — vacuum (JUKI condition)\t0.8 sec/part\nInsertion speed — gripper (JUKI condition)\t1.3 sec/part\nPlacement speed — chip (optimal)\t17,500 CPH\nPlacement speed — IC\t4,100 CPH\nPlacement accuracy — laser recognition\t±0.05 mm (3σ)\nPlacement accuracy — vision recognition*2\t±0.04 mm\nUTILITIES & INSTALLATION\nResidual number of components control\tOptional*2\nPower supply\t200 to 415 VAC 3-phase\nApparent power\t1.8 kVA\nCircuit breaker\tOptional*2\nOperation air pressure\t0.5 ± 0.05 MPa\nAir consumption\t345 L/min (50 L/min with vacuum pump)\nVacuum pump\tOptional*2\nConveyor height\t900 mm (950 mm optional)\nMachine dimensions (W × D × H)*4\t1,445 × 1,295 × 1,460 mm\nMass (approximately)\t1,000 kg\n*1 Requires long PWB option (indexes PWB twice).\n*2 Optional specification.\n*3 For component height 28 mm.\n*4 Dimensions of machine described are for conveyor height 900 mm.\nOPTIONS\nConfiguration Options\n\nThe brochure options matrix is shown in full so both JM models can be compared side by side.\n\nAvailable options for the JM-10 and JM-20\nOPTION\t\nJM-10\nThis model\n\t\nJM-20\n\nATC 6–6\t\nadd_circle\nOptional\n\t\n—\nNot applicable\n\nATC 10–12\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nCheck nozzle base*1\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nC-ATC (ATC for chuck nozzle)\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nRear side operation unit\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor extension 150 mm\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor extension 250 mm\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor guide 100 mm\t\nadd_circle\nOptional\n\t\n—\nNot applicable\n\nThree-color signal light (with buzzer)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nVacuum pump\t\nadd_circle\nOptional\n\t\ncheck_circle\nStandard\n\nMain line filter\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nCircuit breaker\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nConveyor height 950 mm\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nPlacement force control\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nLong board support\t\n—\nNot applicable\n\t\ncheck_circle\nStandard\n\nVision centering system (54 mm view camera)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nVision centering system (27 mm view camera)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nSMT feeder version bank (selectable front and/or rear)\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nSMT connector bracket\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nMI Line Optimizer*2\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nResidual number of components control\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n*1 For the chuck nozzle, separate custom parts will be required.\n*2 This option is available for line control optimization.\nStandard = included with the model; Optional = available as an option; — = not applicable to that model.\nFEEDER CAPACITY\nFeeder Capacity\n\nMaximum applicable number of the same feeder, with front and rear combined.\n\nMaximum feeder capacity for the JM-10 and JM-20\nFEEDER TYPE\t\nJM-10\nThis model\n\t\nJM-20\n\nTape feeder (8 mm tape)\t60\t80\nRadial feeder MRF-S\t20\t26\nRadial feeder MRF-L\t14\t20\nAxial feeder MAF-S\t16\t22\nAxial feeder MAF-L\t12\t16\nStick feeder\t12\t16\nBowl feeder MBF*1\t1–2\t—\nBowl feeder MBF-C*4\t1\t2\nBowl feeder MBF-L*4\t2\t2\nTray holder TRS (full)*2\t1\t2\nMatrix tray server MTS*2\t1\t1\n*1 Customization possible.\n*2 Please contact our sales person for tray specification detail.\n*3 Max. applicable number of same feeders (front and rear total).\n*4 Max. 2 units for an MBF bank, max. 1 unit for a mechanical bank.\n*5 Applicable only on front side.\n*6 Applicable only on rear side.\nALSO IN THE JM SERIES\nJM-20\n\nAdvanced model for larger/heavier components and larger boards.\n\nView JM-20\narrow_forward\nCompare Models\nengineering\nEnquire About the JM-10\n\nTell Hi-Tech SMT about your boards, components and production targets. We'll confirm the right JM-10 configuration and options with you.\n\nRequest an Enquiry\narrow_forward\nContact Us\nmemory\nHi-Tech SMT\n\nAdvanced Surface Mount Technology and PCBA enterprise solutions engineered for precision manufacturing.\n\nNavigation\nProducts\nSolutions\nServices\nAbout Us\nCompliance\nPrivacy Policy\nTerms of Service\nJUKI Association\nGlobal Association\n\nAssociated with JUKI Corporation, Japan.\n\n© 2026 Hi-Tech SMT Systems. All rights reserved.\n\nSupport\nSecurity\nContact",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "badResponses": [
+      "404 http://127.0.0.1:3000/contact-us?_rsc=l_Yow1OLVwW9Cadz",
+      "404 http://127.0.0.1:3000/discuss-project?_rsc=l_Yow1OLVwW9Cadz",
+      "404 http://127.0.0.1:3000/contact-us?type=product-enquiry&product=juki-jm-10&_rsc=l_Yow1OLVwW9Cadz",
+      "404 http://127.0.0.1:3000/privacy-policy?_rsc=l_Yow1OLVwW9Cadz",
+      "404 http://127.0.0.1:3000/terms?_rsc=l_Yow1OLVwW9Cadz"
+    ],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-products-jm-10-1440.png"
+  },
+  "jm-10-390": {
+    "title": "JUKI JM-10 Multitask Platform | Hi-Tech SMT Systems",
+    "description": "JUKI JM-10 compact multitask platform for automated through-hole and odd-form insertion, with laser lead detection and a 410 × 250 mm board range.",
+    "canonical": "http://localhost:3000/products/juki-jm-10",
+    "activeNav": "Products",
+    "headings": {
+      "h1": "JM-10 Multitask Platform",
+      "h2": [
+        "Compact automation for smaller components",
+        "Engineered for Automated Insertion",
+        "JM-10 Technical Specifications",
+        "Configuration Options",
+        "Feeder Capacity",
+        "JM-20",
+        "Enquire About the JM-10"
+      ]
+    },
+    "breadcrumb": [
+      "Products",
+      "chevron_right",
+      "JM-10"
+    ],
+    "document": {
+      "scrollWidth": 390,
+      "scrollHeight": 11154
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 502
+      },
+      "h1": {
+        "x": 24,
+        "y": 210,
+        "width": 342,
+        "height": 90
+      }
+    },
+    "h1Style": {
+      "fontSize": "36px",
+      "lineHeight": "45px",
+      "fontWeight": "400"
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 390,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-10.webp&w=3840&q=75",
+        "alt": ""
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 390,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-10.webp&w=3840&q=75",
+        "alt": "JUKI JM-10 compact automated insertion machine from the JM Series brochure"
+      }
+    ],
+    "tables": [
+      {
+        "caption": "JM-10 specification table",
+        "rows": 26,
+        "firstRow": [
+          "Board & Component Handling",
+          "Speed & AccuracyInsertion and placement speed figures are stated for component height 28 mm.*3",
+          "Utilities & Installation"
+        ],
+        "lastRow": [
+          "Component size — vision recognition (27 mm camera)*2",
+          "1005 ~ □24 mm",
+          "Placement accuracy — vision recognition*2",
+          "±0.04 mm",
+          "Mass (approximately)",
+          "1,000 kg"
+        ],
+        "scrollWidth": 720,
+        "clientWidth": 340
+      },
+      {
+        "caption": "Available options for the JM-10 and JM-20",
+        "rows": 21,
+        "firstRow": [
+          "ATC 6–6",
+          "add_circleOptional",
+          "—Not applicable"
+        ],
+        "lastRow": [
+          "Residual number of components control",
+          "add_circleOptional",
+          "add_circleOptional"
+        ],
+        "scrollWidth": 640,
+        "clientWidth": 340
+      },
+      {
+        "caption": "Maximum feeder capacity for the JM-10 and JM-20",
+        "rows": 11,
+        "firstRow": [
+          "Tape feeder (8 mm tape)",
+          "60",
+          "80"
+        ],
+        "lastRow": [
+          "Matrix tray server MTS*2",
+          "1",
+          "1"
+        ],
+        "scrollWidth": 560,
+        "clientWidth": 340
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Products",
+        "href": "/products"
+      },
+      {
+        "text": "Request an Enquiryarrow_forward",
+        "href": "#enquiry"
+      },
+      {
+        "text": "Compare Models",
+        "href": "/products"
+      },
+      {
+        "text": "View JM-20arrow_forward",
+        "href": "/products/juki-jm-20"
+      },
+      {
+        "text": "Compare Models",
+        "href": "/products"
+      },
+      {
+        "text": "Request an Enquiryarrow_forward",
+        "href": "/contact-us?type=product-enquiry&product=juki-jm-10"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "bodyText": "Skip to main content\nmemory\nHi-Tech SMT\nmenu\nProducts\nchevron_right\nJM-10\nverified\nJUKI · JM SERIES\nJM-10 Multitask Platform\n\nCompact model for applications with smaller components.\n\nRequest an Enquiry\narrow_forward\nCompare Models\n\nProduct image reproduced from the JUKI JM Series brochure.\n\nOVERVIEW\nCompact automation for smaller components\n\nThe JM-10 brings automated insertion to products that would otherwise depend on manual through-hole work. It is the compact model in the JM Series, intended for applications with smaller components and M-size boards.\n\nAuto insertion (AI), surface-mount (SMT) and manual-insertion (MI) components can be handled on one platform. A laser sensor measures the component body and lead tips before insertion, while the component detection function monitors pick, fall and release.\n\nBOARD SIZE (SINGLE CLAMP)\n410 × 250 mm\nCOMPONENT HEIGHT\n28 mm\nPLACEMENT ACCURACY (LASER)\n±0.05 mm\nMASS (APPROXIMATELY)\n1,000 kg\nCAPABILITIES\nEngineered for Automated Insertion\n\nLaser measurement and component detection are central to the JM Series, alongside a wide choice of feeders and options.\n\ncenter_focus_strong\nLaser lead detection\n\nThe laser sensor measures the component body and lead tips for accurate insertion.\n\nfact_check\nComponent detection\n\nConfirms the correct part is picked, detects a fall before placement and checks release on the board.\n\nprecision_manufacturing\nMixed-technology handling\n\nAuto insertion, SMT and manual-insertion components on a single multitask platform.\n\nview_week\nWide feeder variety\n\nTape, stick, radial, axial, tray and bulk feeders, with custom feeders available.\n\npublic\nGlobal support\n\nBacked by JUKI's worldwide support network and customization response.\n\nstraighten\nCompact footprint\n\nM-size board handling (410 × 250 mm single clamp) and a 1,000 kg installed mass.\n\nSPECIFICATIONS\nJM-10 Technical Specifications\n\nValues are reproduced from the JUKI JM Series brochure (Aug-2013 / Rev.02). Optional items carry the brochure footnotes.\n\nScroll horizontally to see every column.\n\nJM-10 specification table\nSPECIFICATION\t\nM-SIZE BOARD\n\nBOARD & COMPONENT HANDLING\nBoard size — single clamp\t410 × 250 mm\nBoard size — double clamp\t—\nPCB weight\tMax. 2 kg\nComponent height\t28 mm\nComponent size — laser recognition\t0603 ~ □33.5 mm\nComponent size — vision recognition (54 mm camera)*2\t□3 mm ~ □33.5 mm\nComponent size — vision recognition (27 mm camera)*2\t1005 ~ □24 mm\nSPEED & ACCURACYInsertion and placement speed figures are stated for component height 28 mm.*3\nInsertion speed — vacuum (JUKI condition)\t0.8 sec/part\nInsertion speed — gripper (JUKI condition)\t1.3 sec/part\nPlacement speed — chip (optimal)\t17,500 CPH\nPlacement speed — IC\t4,100 CPH\nPlacement accuracy — laser recognition\t±0.05 mm (3σ)\nPlacement accuracy — vision recognition*2\t±0.04 mm\nUTILITIES & INSTALLATION\nResidual number of components control\tOptional*2\nPower supply\t200 to 415 VAC 3-phase\nApparent power\t1.8 kVA\nCircuit breaker\tOptional*2\nOperation air pressure\t0.5 ± 0.05 MPa\nAir consumption\t345 L/min (50 L/min with vacuum pump)\nVacuum pump\tOptional*2\nConveyor height\t900 mm (950 mm optional)\nMachine dimensions (W × D × H)*4\t1,445 × 1,295 × 1,460 mm\nMass (approximately)\t1,000 kg\n*1 Requires long PWB option (indexes PWB twice).\n*2 Optional specification.\n*3 For component height 28 mm.\n*4 Dimensions of machine described are for conveyor height 900 mm.\nOPTIONS\nConfiguration Options\n\nThe brochure options matrix is shown in full so both JM models can be compared side by side.\n\nScroll horizontally to see every column.\n\nAvailable options for the JM-10 and JM-20\nOPTION\t\nJM-10\nThis model\n\t\nJM-20\n\nATC 6–6\t\nadd_circle\nOptional\n\t\n—\nNot applicable\n\nATC 10–12\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nCheck nozzle base*1\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nC-ATC (ATC for chuck nozzle)\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nRear side operation unit\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor extension 150 mm\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor extension 250 mm\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor guide 100 mm\t\nadd_circle\nOptional\n\t\n—\nNot applicable\n\nThree-color signal light (with buzzer)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nVacuum pump\t\nadd_circle\nOptional\n\t\ncheck_circle\nStandard\n\nMain line filter\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nCircuit breaker\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nConveyor height 950 mm\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nPlacement force control\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nLong board support\t\n—\nNot applicable\n\t\ncheck_circle\nStandard\n\nVision centering system (54 mm view camera)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nVision centering system (27 mm view camera)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nSMT feeder version bank (selectable front and/or rear)\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nSMT connector bracket\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nMI Line Optimizer*2\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nResidual number of components control\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n*1 For the chuck nozzle, separate custom parts will be required.\n*2 This option is available for line control optimization.\nStandard = included with the model; Optional = available as an option; — = not applicable to that model.\nFEEDER CAPACITY\nFeeder Capacity\n\nMaximum applicable number of the same feeder, with front and rear combined.\n\nScroll horizontally to see every column.\n\nMaximum feeder capacity for the JM-10 and JM-20\nFEEDER TYPE\t\nJM-10\nThis model\n\t\nJM-20\n\nTape feeder (8 mm tape)\t60\t80\nRadial feeder MRF-S\t20\t26\nRadial feeder MRF-L\t14\t20\nAxial feeder MAF-S\t16\t22\nAxial feeder MAF-L\t12\t16\nStick feeder\t12\t16\nBowl feeder MBF*1\t1–2\t—\nBowl feeder MBF-C*4\t1\t2\nBowl feeder MBF-L*4\t2\t2\nTray holder TRS (full)*2\t1\t2\nMatrix tray server MTS*2\t1\t1\n*1 Customization possible.\n*2 Please contact our sales person for tray specification detail.\n*3 Max. applicable number of same feeders (front and rear total).\n*4 Max. 2 units for an MBF bank, max. 1 unit for a mechanical bank.\n*5 Applicable only on front side.\n*6 Applicable only on rear side.\nALSO IN THE JM SERIES\nJM-20\n\nAdvanced model for larger/heavier components and larger boards.\n\nView JM-20\narrow_forward\nCompare Models\nengineering\nEnquire About the JM-10\n\nTell Hi-Tech SMT about your boards, components and production targets. We'll confirm the right JM-10 configuration and options with you.\n\nRequest an Enquiry\narrow_forward\nContact Us\nmemory\nHi-Tech SMT\n\nAdvanced Surface Mount Technology and PCBA enterprise solutions engineered for precision manufacturing.\n\nNavigation\nProducts\nSolutions\nServices\nAbout Us\nCompliance\nPrivacy Policy\nTerms of Service\nJUKI Association\nGlobal Association\n\nAssociated with JUKI Corporation, Japan.\n\n© 2026 Hi-Tech SMT Systems. All rights reserved.\n\nSupport\nSecurity\nContact",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "badResponses": [
+      "404 http://127.0.0.1:3000/contact-us?type=product-enquiry&product=juki-jm-10&_rsc=l_Yow1OLVwW9Cadz",
+      "404 http://127.0.0.1:3000/contact-us?_rsc=l_Yow1OLVwW9Cadz",
+      "404 http://127.0.0.1:3000/privacy-policy?_rsc=l_Yow1OLVwW9Cadz",
+      "404 http://127.0.0.1:3000/terms?_rsc=l_Yow1OLVwW9Cadz"
+    ],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-products-jm-10-390.png"
+  },
+  "jm-20-1440": {
+    "title": "JUKI JM-20 Multitask Platform | Hi-Tech SMT Systems",
+    "description": "JUKI JM-20 advanced multitask platform for larger through-hole components and L/XL boards, with laser lead detection and up to 55 mm component height.",
+    "canonical": "http://localhost:3000/products/juki-jm-20",
+    "activeNav": "Products",
+    "headings": {
+      "h1": "JM-20 Multitask Platform",
+      "h2": [
+        "Larger-board automation for heavier components",
+        "Engineered for Automated Insertion",
+        "JM-20 Technical Specifications",
+        "Configuration Options",
+        "Feeder Capacity",
+        "JM-10",
+        "Enquire About the JM-20"
+      ]
+    },
+    "breadcrumb": [
+      "Products",
+      "chevron_right",
+      "JM-20"
+    ],
+    "document": {
+      "scrollWidth": 1440,
+      "scrollHeight": 7560
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 1440,
+        "height": 480
+      },
+      "h1": {
+        "x": 104,
+        "y": 270,
+        "width": 896,
+        "height": 48
+      }
+    },
+    "h1Style": {
+      "fontSize": "48px",
+      "lineHeight": "48px",
+      "fontWeight": "400"
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 900,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-20.webp&w=3840&q=75",
+        "alt": ""
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 450,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-20.webp&w=3840&q=75",
+        "alt": "JUKI JM-20 advanced automated insertion machine from the JM Series brochure"
+      }
+    ],
+    "tables": [
+      {
+        "caption": "JM-20 specification table",
+        "rows": 26,
+        "firstRow": [
+          "Board & Component Handling",
+          "Speed & AccuracyInsertion and placement speed figures are stated for component height 28 mm.*3",
+          "Utilities & Installation"
+        ],
+        "lastRow": [
+          "Component size — vision recognition (27 mm camera)*2",
+          "1005 ~ □24 mm",
+          "Placement accuracy — vision recognition*2",
+          "±0.04 mm",
+          "Mass (approximately)",
+          "1,760 kg",
+          "1,985 kg"
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1230
+      },
+      {
+        "caption": "Available options for the JM-10 and JM-20",
+        "rows": 21,
+        "firstRow": [
+          "ATC 6–6",
+          "add_circleOptional",
+          "—Not applicable"
+        ],
+        "lastRow": [
+          "Residual number of components control",
+          "add_circleOptional",
+          "add_circleOptional"
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1230
+      },
+      {
+        "caption": "Maximum feeder capacity for the JM-10 and JM-20",
+        "rows": 11,
+        "firstRow": [
+          "Tape feeder (8 mm tape)",
+          "60",
+          "80"
+        ],
+        "lastRow": [
+          "Matrix tray server MTS*2",
+          "1",
+          "1"
+        ],
+        "scrollWidth": 1230,
+        "clientWidth": 1230
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Products",
+        "href": "/products"
+      },
+      {
+        "text": "Request an Enquiryarrow_forward",
+        "href": "#enquiry"
+      },
+      {
+        "text": "Compare Models",
+        "href": "/products"
+      },
+      {
+        "text": "View JM-10arrow_forward",
+        "href": "/products/juki-jm-10"
+      },
+      {
+        "text": "Compare Models",
+        "href": "/products"
+      },
+      {
+        "text": "Request an Enquiryarrow_forward",
+        "href": "/contact-us?type=product-enquiry&product=juki-jm-20"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "bodyText": "Skip to main content\nmemory\nHi-Tech SMT\nHome\nAbout Us\nProducts\nSolutions\nexpand_more\nServices\nContact Us\nDiscuss Your Project\nProducts\nchevron_right\nJM-20\nverified\nJUKI · JM SERIES\nJM-20 Multitask Platform\n\nAdvanced model for larger/heavier components and larger boards.\n\nRequest an Enquiry\narrow_forward\nCompare Models\n\nProduct image reproduced from the JUKI JM Series brochure.\n\nOVERVIEW\nLarger-board automation for heavier components\n\nThe JM-20 is the advanced model in the JM Series, built for larger boards, heavier PCBs up to 4 kg and components up to 55 mm. It is available in L-size and XL-size board configurations.\n\nLike the JM-10, it combines AI, SMT and MI component handling on one platform. The laser sensor measures the component body and lead tips, and the component detection function monitors pick, fall and release to reduce defects.\n\nBOARD SIZE (DOUBLE CLAMP, XL)\n800 × 560 mm\nCOMPONENT HEIGHT\n28 mm / 55 mm\nPLACEMENT ACCURACY (LASER)\n±0.05 mm\nMASS (APPROXIMATELY)\n1,760–1,985 kg\nCAPABILITIES\nEngineered for Automated Insertion\n\nLaser measurement and component detection are central to the JM Series, alongside a wide choice of feeders and options.\n\ncenter_focus_strong\nLaser lead detection\n\nThe laser sensor measures the component body and lead tips for accurate insertion.\n\nfact_check\nComponent detection\n\nConfirms the correct part is picked, detects a fall before placement and checks release on the board.\n\nstraighten\nL-size and XL-size boards\n\nSingle-clamp boards up to 410 × 560 mm and double-clamp boards up to 800 × 560 mm with the long-board option.\n\nscale\nHeavier components\n\nHandles PCBs up to 4 kg and component heights up to 55 mm.\n\nview_week\nWide feeder variety\n\nTape, stick, radial, axial, tray and bulk feeders, with custom feeders available.\n\npublic\nGlobal support\n\nBacked by JUKI's worldwide support network and customization response.\n\nSPECIFICATIONS\nJM-20 Technical Specifications\n\nValues are reproduced from the JUKI JM Series brochure (Aug-2013 / Rev.02). Optional items carry the brochure footnotes.\n\nJM-20 specification table\nSPECIFICATION\t\nL-SIZE BOARD\n\t\nXL-SIZE BOARD\n\nBOARD & COMPONENT HANDLING\nBoard size — single clamp\t410 × 360 mm\t410 × 560 mm\nBoard size — double clamp\t800 × 360 mm*1\t800 × 560 mm*1\nPCB weight\tMax. 4 kg\nComponent height\t28 mm / 55 mm\nComponent size — laser recognition\t0603 ~ □50 mm\nComponent size — vision recognition (54 mm camera)*2\t□3 mm ~ □50 mm\nComponent size — vision recognition (27 mm camera)*2\t1005 ~ □24 mm\nSPEED & ACCURACYInsertion and placement speed figures are stated for component height 28 mm.*3\nInsertion speed — vacuum (JUKI condition)\t0.8 sec/part\nInsertion speed — gripper (JUKI condition)\t1.3 sec/part\nPlacement speed — chip (optimal)\t15,500 CPH*2\nPlacement speed — IC\t4,200 CPH*2\nPlacement accuracy — laser recognition\t±0.05 mm (3σ)\nPlacement accuracy — vision recognition*2\t±0.04 mm\nUTILITIES & INSTALLATION\nResidual number of components control\tOptional*2\nPower supply\t200 to 415 VAC 3-phase\nApparent power\t2.0 kVA\nCircuit breaker\tOptional*2\nOperation air pressure\t0.5 ± 0.05 MPa\nAir consumption\t50 L/min\nVacuum pump\tStandard\nConveyor height\t900 mm (950 mm optional)\nMachine dimensions (W × D × H)*4\t1,500 × 1,657 × 1,550 mm\t1,500 × 1,892 × 1,550 mm\nMass (approximately)\t1,760 kg\t1,985 kg\n*1 Requires long PWB option (indexes PWB twice).\n*2 Optional specification.\n*3 For component height 28 mm.\n*4 Dimensions of machine described are for conveyor height 900 mm.\nOPTIONS\nConfiguration Options\n\nThe brochure options matrix is shown in full so both JM models can be compared side by side.\n\nAvailable options for the JM-10 and JM-20\nOPTION\t\nJM-10\n\t\nJM-20\nThis model\n\nATC 6–6\t\nadd_circle\nOptional\n\t\n—\nNot applicable\n\nATC 10–12\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nCheck nozzle base*1\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nC-ATC (ATC for chuck nozzle)\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nRear side operation unit\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor extension 150 mm\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor extension 250 mm\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor guide 100 mm\t\nadd_circle\nOptional\n\t\n—\nNot applicable\n\nThree-color signal light (with buzzer)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nVacuum pump\t\nadd_circle\nOptional\n\t\ncheck_circle\nStandard\n\nMain line filter\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nCircuit breaker\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nConveyor height 950 mm\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nPlacement force control\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nLong board support\t\n—\nNot applicable\n\t\ncheck_circle\nStandard\n\nVision centering system (54 mm view camera)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nVision centering system (27 mm view camera)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nSMT feeder version bank (selectable front and/or rear)\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nSMT connector bracket\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nMI Line Optimizer*2\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nResidual number of components control\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n*1 For the chuck nozzle, separate custom parts will be required.\n*2 This option is available for line control optimization.\nStandard = included with the model; Optional = available as an option; — = not applicable to that model.\nFEEDER CAPACITY\nFeeder Capacity\n\nMaximum applicable number of the same feeder, with front and rear combined.\n\nMaximum feeder capacity for the JM-10 and JM-20\nFEEDER TYPE\t\nJM-10\n\t\nJM-20\nThis model\n\nTape feeder (8 mm tape)\t60\t80\nRadial feeder MRF-S\t20\t26\nRadial feeder MRF-L\t14\t20\nAxial feeder MAF-S\t16\t22\nAxial feeder MAF-L\t12\t16\nStick feeder\t12\t16\nBowl feeder MBF*1\t1–2\t—\nBowl feeder MBF-C*4\t1\t2\nBowl feeder MBF-L*4\t2\t2\nTray holder TRS (full)*2\t1\t2\nMatrix tray server MTS*2\t1\t1\n*1 Customization possible.\n*2 Please contact our sales person for tray specification detail.\n*3 Max. applicable number of same feeders (front and rear total).\n*4 Max. 2 units for an MBF bank, max. 1 unit for a mechanical bank.\n*5 Applicable only on front side.\n*6 Applicable only on rear side.\nALSO IN THE JM SERIES\nJM-10\n\nCompact model for applications with smaller components.\n\nView JM-10\narrow_forward\nCompare Models\nengineering\nEnquire About the JM-20\n\nTell Hi-Tech SMT about your boards, components and production targets. We'll confirm the right JM-20 configuration and options with you.\n\nRequest an Enquiry\narrow_forward\nContact Us\nmemory\nHi-Tech SMT\n\nAdvanced Surface Mount Technology and PCBA enterprise solutions engineered for precision manufacturing.\n\nNavigation\nProducts\nSolutions\nServices\nAbout Us\nCompliance\nPrivacy Policy\nTerms of Service\nJUKI Association\nGlobal Association\n\nAssociated with JUKI Corporation, Japan.\n\n© 2026 Hi-Tech SMT Systems. All rights reserved.\n\nSupport\nSecurity\nContact",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "badResponses": [
+      "404 http://127.0.0.1:3000/contact-us?_rsc=NMp6U0Y5_7n0JMNw",
+      "404 http://127.0.0.1:3000/discuss-project?_rsc=NMp6U0Y5_7n0JMNw",
+      "404 http://127.0.0.1:3000/contact-us?type=product-enquiry&product=juki-jm-20&_rsc=NMp6U0Y5_7n0JMNw",
+      "404 http://127.0.0.1:3000/privacy-policy?_rsc=NMp6U0Y5_7n0JMNw",
+      "404 http://127.0.0.1:3000/terms?_rsc=NMp6U0Y5_7n0JMNw"
+    ],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-products-jm-20-1440.png"
+  },
+  "jm-20-390": {
+    "title": "JUKI JM-20 Multitask Platform | Hi-Tech SMT Systems",
+    "description": "JUKI JM-20 advanced multitask platform for larger through-hole components and L/XL boards, with laser lead detection and up to 55 mm component height.",
+    "canonical": "http://localhost:3000/products/juki-jm-20",
+    "activeNav": "Products",
+    "headings": {
+      "h1": "JM-20 Multitask Platform",
+      "h2": [
+        "Larger-board automation for heavier components",
+        "Engineered for Automated Insertion",
+        "JM-20 Technical Specifications",
+        "Configuration Options",
+        "Feeder Capacity",
+        "JM-10",
+        "Enquire About the JM-20"
+      ]
+    },
+    "breadcrumb": [
+      "Products",
+      "chevron_right",
+      "JM-20"
+    ],
+    "document": {
+      "scrollWidth": 390,
+      "scrollHeight": 11152
+    },
+    "boxes": {
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 502
+      },
+      "h1": {
+        "x": 24,
+        "y": 210,
+        "width": 342,
+        "height": 90
+      }
+    },
+    "h1Style": {
+      "fontSize": "36px",
+      "lineHeight": "45px",
+      "fontWeight": "400"
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 390,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-20.webp&w=3840&q=75",
+        "alt": ""
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 390,
+        "src": "/_next/image?url=%2Fproducts%2Fjuki-jm-20.webp&w=3840&q=75",
+        "alt": "JUKI JM-20 advanced automated insertion machine from the JM Series brochure"
+      }
+    ],
+    "tables": [
+      {
+        "caption": "JM-20 specification table",
+        "rows": 26,
+        "firstRow": [
+          "Board & Component Handling",
+          "Speed & AccuracyInsertion and placement speed figures are stated for component height 28 mm.*3",
+          "Utilities & Installation"
+        ],
+        "lastRow": [
+          "Component size — vision recognition (27 mm camera)*2",
+          "1005 ~ □24 mm",
+          "Placement accuracy — vision recognition*2",
+          "±0.04 mm",
+          "Mass (approximately)",
+          "1,760 kg",
+          "1,985 kg"
+        ],
+        "scrollWidth": 720,
+        "clientWidth": 340
+      },
+      {
+        "caption": "Available options for the JM-10 and JM-20",
+        "rows": 21,
+        "firstRow": [
+          "ATC 6–6",
+          "add_circleOptional",
+          "—Not applicable"
+        ],
+        "lastRow": [
+          "Residual number of components control",
+          "add_circleOptional",
+          "add_circleOptional"
+        ],
+        "scrollWidth": 640,
+        "clientWidth": 340
+      },
+      {
+        "caption": "Maximum feeder capacity for the JM-10 and JM-20",
+        "rows": 11,
+        "firstRow": [
+          "Tape feeder (8 mm tape)",
+          "60",
+          "80"
+        ],
+        "lastRow": [
+          "Matrix tray server MTS*2",
+          "1",
+          "1"
+        ],
+        "scrollWidth": 560,
+        "clientWidth": 340
+      }
+    ],
+    "mainLinks": [
+      {
+        "text": "Products",
+        "href": "/products"
+      },
+      {
+        "text": "Request an Enquiryarrow_forward",
+        "href": "#enquiry"
+      },
+      {
+        "text": "Compare Models",
+        "href": "/products"
+      },
+      {
+        "text": "View JM-10arrow_forward",
+        "href": "/products/juki-jm-10"
+      },
+      {
+        "text": "Compare Models",
+        "href": "/products"
+      },
+      {
+        "text": "Request an Enquiryarrow_forward",
+        "href": "/contact-us?type=product-enquiry&product=juki-jm-20"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "bodyText": "Skip to main content\nmemory\nHi-Tech SMT\nmenu\nProducts\nchevron_right\nJM-20\nverified\nJUKI · JM SERIES\nJM-20 Multitask Platform\n\nAdvanced model for larger/heavier components and larger boards.\n\nRequest an Enquiry\narrow_forward\nCompare Models\n\nProduct image reproduced from the JUKI JM Series brochure.\n\nOVERVIEW\nLarger-board automation for heavier components\n\nThe JM-20 is the advanced model in the JM Series, built for larger boards, heavier PCBs up to 4 kg and components up to 55 mm. It is available in L-size and XL-size board configurations.\n\nLike the JM-10, it combines AI, SMT and MI component handling on one platform. The laser sensor measures the component body and lead tips, and the component detection function monitors pick, fall and release to reduce defects.\n\nBOARD SIZE (DOUBLE CLAMP, XL)\n800 × 560 mm\nCOMPONENT HEIGHT\n28 mm / 55 mm\nPLACEMENT ACCURACY (LASER)\n±0.05 mm\nMASS (APPROXIMATELY)\n1,760–1,985 kg\nCAPABILITIES\nEngineered for Automated Insertion\n\nLaser measurement and component detection are central to the JM Series, alongside a wide choice of feeders and options.\n\ncenter_focus_strong\nLaser lead detection\n\nThe laser sensor measures the component body and lead tips for accurate insertion.\n\nfact_check\nComponent detection\n\nConfirms the correct part is picked, detects a fall before placement and checks release on the board.\n\nstraighten\nL-size and XL-size boards\n\nSingle-clamp boards up to 410 × 560 mm and double-clamp boards up to 800 × 560 mm with the long-board option.\n\nscale\nHeavier components\n\nHandles PCBs up to 4 kg and component heights up to 55 mm.\n\nview_week\nWide feeder variety\n\nTape, stick, radial, axial, tray and bulk feeders, with custom feeders available.\n\npublic\nGlobal support\n\nBacked by JUKI's worldwide support network and customization response.\n\nSPECIFICATIONS\nJM-20 Technical Specifications\n\nValues are reproduced from the JUKI JM Series brochure (Aug-2013 / Rev.02). Optional items carry the brochure footnotes.\n\nScroll horizontally to see every column.\n\nJM-20 specification table\nSPECIFICATION\t\nL-SIZE BOARD\n\t\nXL-SIZE BOARD\n\nBOARD & COMPONENT HANDLING\nBoard size — single clamp\t410 × 360 mm\t410 × 560 mm\nBoard size — double clamp\t800 × 360 mm*1\t800 × 560 mm*1\nPCB weight\tMax. 4 kg\nComponent height\t28 mm / 55 mm\nComponent size — laser recognition\t0603 ~ □50 mm\nComponent size — vision recognition (54 mm camera)*2\t□3 mm ~ □50 mm\nComponent size — vision recognition (27 mm camera)*2\t1005 ~ □24 mm\nSPEED & ACCURACYInsertion and placement speed figures are stated for component height 28 mm.*3\nInsertion speed — vacuum (JUKI condition)\t0.8 sec/part\nInsertion speed — gripper (JUKI condition)\t1.3 sec/part\nPlacement speed — chip (optimal)\t15,500 CPH*2\nPlacement speed — IC\t4,200 CPH*2\nPlacement accuracy — laser recognition\t±0.05 mm (3σ)\nPlacement accuracy — vision recognition*2\t±0.04 mm\nUTILITIES & INSTALLATION\nResidual number of components control\tOptional*2\nPower supply\t200 to 415 VAC 3-phase\nApparent power\t2.0 kVA\nCircuit breaker\tOptional*2\nOperation air pressure\t0.5 ± 0.05 MPa\nAir consumption\t50 L/min\nVacuum pump\tStandard\nConveyor height\t900 mm (950 mm optional)\nMachine dimensions (W × D × H)*4\t1,500 × 1,657 × 1,550 mm\t1,500 × 1,892 × 1,550 mm\nMass (approximately)\t1,760 kg\t1,985 kg\n*1 Requires long PWB option (indexes PWB twice).\n*2 Optional specification.\n*3 For component height 28 mm.\n*4 Dimensions of machine described are for conveyor height 900 mm.\nOPTIONS\nConfiguration Options\n\nThe brochure options matrix is shown in full so both JM models can be compared side by side.\n\nScroll horizontally to see every column.\n\nAvailable options for the JM-10 and JM-20\nOPTION\t\nJM-10\n\t\nJM-20\nThis model\n\nATC 6–6\t\nadd_circle\nOptional\n\t\n—\nNot applicable\n\nATC 10–12\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nCheck nozzle base*1\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nC-ATC (ATC for chuck nozzle)\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nRear side operation unit\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor extension 150 mm\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor extension 250 mm\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nConveyor guide 100 mm\t\nadd_circle\nOptional\n\t\n—\nNot applicable\n\nThree-color signal light (with buzzer)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nVacuum pump\t\nadd_circle\nOptional\n\t\ncheck_circle\nStandard\n\nMain line filter\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nCircuit breaker\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nConveyor height 950 mm\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nPlacement force control\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nLong board support\t\n—\nNot applicable\n\t\ncheck_circle\nStandard\n\nVision centering system (54 mm view camera)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nVision centering system (27 mm view camera)\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nSMT feeder version bank (selectable front and/or rear)\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nSMT connector bracket\t\n—\nNot applicable\n\t\nadd_circle\nOptional\n\nMI Line Optimizer*2\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n\nResidual number of components control\t\nadd_circle\nOptional\n\t\nadd_circle\nOptional\n*1 For the chuck nozzle, separate custom parts will be required.\n*2 This option is available for line control optimization.\nStandard = included with the model; Optional = available as an option; — = not applicable to that model.\nFEEDER CAPACITY\nFeeder Capacity\n\nMaximum applicable number of the same feeder, with front and rear combined.\n\nScroll horizontally to see every column.\n\nMaximum feeder capacity for the JM-10 and JM-20\nFEEDER TYPE\t\nJM-10\n\t\nJM-20\nThis model\n\nTape feeder (8 mm tape)\t60\t80\nRadial feeder MRF-S\t20\t26\nRadial feeder MRF-L\t14\t20\nAxial feeder MAF-S\t16\t22\nAxial feeder MAF-L\t12\t16\nStick feeder\t12\t16\nBowl feeder MBF*1\t1–2\t—\nBowl feeder MBF-C*4\t1\t2\nBowl feeder MBF-L*4\t2\t2\nTray holder TRS (full)*2\t1\t2\nMatrix tray server MTS*2\t1\t1\n*1 Customization possible.\n*2 Please contact our sales person for tray specification detail.\n*3 Max. applicable number of same feeders (front and rear total).\n*4 Max. 2 units for an MBF bank, max. 1 unit for a mechanical bank.\n*5 Applicable only on front side.\n*6 Applicable only on rear side.\nALSO IN THE JM SERIES\nJM-10\n\nCompact model for applications with smaller components.\n\nView JM-10\narrow_forward\nCompare Models\nengineering\nEnquire About the JM-20\n\nTell Hi-Tech SMT about your boards, components and production targets. We'll confirm the right JM-20 configuration and options with you.\n\nRequest an Enquiry\narrow_forward\nContact Us\nmemory\nHi-Tech SMT\n\nAdvanced Surface Mount Technology and PCBA enterprise solutions engineered for precision manufacturing.\n\nNavigation\nProducts\nSolutions\nServices\nAbout Us\nCompliance\nPrivacy Policy\nTerms of Service\nJUKI Association\nGlobal Association\n\nAssociated with JUKI Corporation, Japan.\n\n© 2026 Hi-Tech SMT Systems. All rights reserved.\n\nSupport\nSecurity\nContact",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "badResponses": [
+      "404 http://127.0.0.1:3000/contact-us?type=product-enquiry&product=juki-jm-20&_rsc=NMp6U0Y5_7n0JMNw",
+      "404 http://127.0.0.1:3000/contact-us?_rsc=NMp6U0Y5_7n0JMNw",
+      "404 http://127.0.0.1:3000/privacy-policy?_rsc=NMp6U0Y5_7n0JMNw",
+      "404 http://127.0.0.1:3000/terms?_rsc=NMp6U0Y5_7n0JMNw"
+    ],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-products-jm-20-390.png"
+  },
+  "enquiryAnchor": {
+    "found": true,
+    "top": 206,
+    "scrollY": 6660
+  },
+  "unknownSlugStatus": 404
+}

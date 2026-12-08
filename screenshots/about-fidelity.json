@@ -1,0 +1,349 @@
+{
+  "390": {
+    "title": "About Us | Hi-Tech SMT Systems",
+    "description": "Hi-Tech SMT Systems brings over 20 years of electronics manufacturing experience and a project coordination association with JUKI Corporation, Japan.",
+    "canonical": "http://localhost:3000/about-us",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "document": {
+      "scrollWidth": 390,
+      "scrollHeight": 8342
+    },
+    "activeNav": "About Us",
+    "headings": {
+      "h1": "Your Trusted Partner for Advanced SMT & PCBA Manufacturing",
+      "h2": [
+        "Two Decades of Electronics Manufacturing Experience",
+        "Mission, Vision & Approach",
+        "Our Areas of Expertise",
+        "Why Choose Hi-Tech SMT",
+        "Let's Build Your Next SMT Production Line"
+      ]
+    },
+    "boxes": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 80
+      },
+      "h1": {
+        "x": 24,
+        "y": 175,
+        "width": 342,
+        "height": 135
+      },
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 600
+      },
+      "story": {
+        "x": 0,
+        "y": 680,
+        "width": 390,
+        "height": 1910
+      },
+      "mission": {
+        "x": 0,
+        "y": 2590,
+        "width": 390,
+        "height": 1454
+      },
+      "expertise": {
+        "x": 0,
+        "y": 4044,
+        "width": 390,
+        "height": 1608
+      },
+      "why": {
+        "x": 0,
+        "y": 5652,
+        "width": 390,
+        "height": 1410
+      },
+      "cta": {
+        "x": 0,
+        "y": 7062,
+        "width": 390,
+        "height": 522
+      }
+    },
+    "styles": {
+      "h1": {
+        "fontFamily": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\"",
+        "fontSize": "36px",
+        "fontWeight": "400",
+        "lineHeight": "45px",
+        "letterSpacing": "-0.9px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "body": {
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "color": "rgb(25, 28, 30)",
+        "backgroundColor": "rgb(247, 249, 252)"
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 312,
+        "alt": ""
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 312,
+        "alt": "Electronics manufacturing facility floor with SMT production equipment"
+      }
+    ],
+    "links": [
+      {
+        "text": "Explore Our Solutionsarrow_forward",
+        "href": "/solutions"
+      },
+      {
+        "text": "Contact Our Team",
+        "href": "/contact-us"
+      },
+      {
+        "text": "01SMT Production Line Planning & Consultationarrow_forwardEnd-to-end blueprinting and capacity calculation for high-efficiency surface mount assembly plants.",
+        "href": "/services#planning"
+      },
+      {
+        "text": "02Complete PCBA Manufacturing Solutionsarrow_forwardIntegrated hardware, software, and stencil solutions ensuring zero-defect circuit board assembly.",
+        "href": "/services#pcba"
+      },
+      {
+        "text": "03Surface Mount Technology (SMT) Equipmentarrow_forwardHigh-speed modular placers, screen printers, and advanced reflow ovens from industry leaders.",
+        "href": "/services#smt-equipment"
+      },
+      {
+        "text": "04Through-Hole Assembly Solutionsarrow_forwardSpecialized insertion systems and selective soldering integration for hybrid component layouts.",
+        "href": "/services#through-hole"
+      },
+      {
+        "text": "05Production Process Optimizationarrow_forwardData-driven workflow tuning to eliminate bottlenecks and maximize throughput velocity.",
+        "href": "/services#optimization"
+      },
+      {
+        "text": "06Factory Setup & Expansion Supportarrow_forwardTurnkey greenfield facility installations and brownfield plant expansions managed seamlessly.",
+        "href": "/services#factory-setup"
+      },
+      {
+        "text": "07Technical Product Selection & Guidancearrow_forwardExpert advisory on machine specifications, feeder compatibility, and nozzle configurations.",
+        "href": "/services#product-selection"
+      },
+      {
+        "text": "08Project Coordination & Implementationarrow_forwardRigorous project management from initial site survey to final factory acceptance testing (FAT).",
+        "href": "/services#project-coordination"
+      },
+      {
+        "text": "Request a Consultationarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "badResponses": [
+      "404 http://127.0.0.1:3000/solutions?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/contact-us?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/services?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/discuss-project?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/products?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/privacy-policy?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/terms?_rsc=fw4oypdZUcfmyYYh"
+    ],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-about-390.png"
+  },
+  "1440": {
+    "title": "About Us | Hi-Tech SMT Systems",
+    "description": "Hi-Tech SMT Systems brings over 20 years of electronics manufacturing experience and a project coordination association with JUKI Corporation, Japan.",
+    "canonical": "http://localhost:3000/about-us",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "document": {
+      "scrollWidth": 1440,
+      "scrollHeight": 4137
+    },
+    "activeNav": "About Us",
+    "headings": {
+      "h1": "Your Trusted Partner for Advanced SMT & PCBA Manufacturing",
+      "h2": [
+        "Two Decades of Electronics Manufacturing Experience",
+        "Mission, Vision & Approach",
+        "Our Areas of Expertise",
+        "Why Choose Hi-Tech SMT",
+        "Let's Build Your Next SMT Production Line"
+      ]
+    },
+    "boxes": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 80
+      },
+      "h1": {
+        "x": 104,
+        "y": 216,
+        "width": 702,
+        "height": 180
+      },
+      "hero": {
+        "x": 0,
+        "y": 80,
+        "width": 1440,
+        "height": 600
+      },
+      "story": {
+        "x": 0,
+        "y": 680,
+        "width": 1440,
+        "height": 788
+      },
+      "mission": {
+        "x": 0,
+        "y": 1468,
+        "width": 1440,
+        "height": 594
+      },
+      "expertise": {
+        "x": 0,
+        "y": 2062,
+        "width": 1440,
+        "height": 688
+      },
+      "why": {
+        "x": 0,
+        "y": 2750,
+        "width": 1440,
+        "height": 629
+      },
+      "cta": {
+        "x": 0,
+        "y": 3379,
+        "width": 1440,
+        "height": 434
+      }
+    },
+    "styles": {
+      "h1": {
+        "fontFamily": "\"Plus Jakarta Sans\", \"Plus Jakarta Sans Fallback\"",
+        "fontSize": "60px",
+        "fontWeight": "400",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.5px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "body": {
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "fontSize": "16px",
+        "color": "rgb(25, 28, 30)",
+        "backgroundColor": "rgb(247, 249, 252)"
+      }
+    },
+    "images": [
+      {
+        "loaded": true,
+        "naturalWidth": 384,
+        "alt": ""
+      },
+      {
+        "loaded": true,
+        "naturalWidth": 460,
+        "alt": "Electronics manufacturing facility floor with SMT production equipment"
+      }
+    ],
+    "links": [
+      {
+        "text": "Explore Our Solutionsarrow_forward",
+        "href": "/solutions"
+      },
+      {
+        "text": "Contact Our Team",
+        "href": "/contact-us"
+      },
+      {
+        "text": "01SMT Production Line Planning & Consultationarrow_forwardEnd-to-end blueprinting and capacity calculation for high-efficiency surface mount assembly plants.",
+        "href": "/services#planning"
+      },
+      {
+        "text": "02Complete PCBA Manufacturing Solutionsarrow_forwardIntegrated hardware, software, and stencil solutions ensuring zero-defect circuit board assembly.",
+        "href": "/services#pcba"
+      },
+      {
+        "text": "03Surface Mount Technology (SMT) Equipmentarrow_forwardHigh-speed modular placers, screen printers, and advanced reflow ovens from industry leaders.",
+        "href": "/services#smt-equipment"
+      },
+      {
+        "text": "04Through-Hole Assembly Solutionsarrow_forwardSpecialized insertion systems and selective soldering integration for hybrid component layouts.",
+        "href": "/services#through-hole"
+      },
+      {
+        "text": "05Production Process Optimizationarrow_forwardData-driven workflow tuning to eliminate bottlenecks and maximize throughput velocity.",
+        "href": "/services#optimization"
+      },
+      {
+        "text": "06Factory Setup & Expansion Supportarrow_forwardTurnkey greenfield facility installations and brownfield plant expansions managed seamlessly.",
+        "href": "/services#factory-setup"
+      },
+      {
+        "text": "07Technical Product Selection & Guidancearrow_forwardExpert advisory on machine specifications, feeder compatibility, and nozzle configurations.",
+        "href": "/services#product-selection"
+      },
+      {
+        "text": "08Project Coordination & Implementationarrow_forwardRigorous project management from initial site survey to final factory acceptance testing (FAT).",
+        "href": "/services#project-coordination"
+      },
+      {
+        "text": "Request a Consultationarrow_forward",
+        "href": "/discuss-project"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us"
+      }
+    ],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "badResponses": [
+      "404 http://127.0.0.1:3000/products?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/services?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/contact-us?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/discuss-project?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/solutions?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/privacy-policy?_rsc=fw4oypdZUcfmyYYh",
+      "404 http://127.0.0.1:3000/terms?_rsc=fw4oypdZUcfmyYYh"
+    ],
+    "screenshot": "C:\\Users\\ADMIN\\Downloads\\hypertech\\screenshots\\site-about-1440.png"
+  },
+  "interactions": {
+    "aboutActive": "page",
+    "drawerVisible": true,
+    "drawerClosed": true
+  }
+}
