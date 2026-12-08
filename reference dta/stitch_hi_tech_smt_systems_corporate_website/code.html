@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary": "#000e1f", "background": "#f7f9fc", "tertiary-fixed-dim": "#8bceff", "inverse-surface": "#2d3133", "surface-container-lowest": "#ffffff", "surface-container-highest": "#e0e3e6", "primary-container": "#10243a", "on-primary-container": "#798ca6", "primary-fixed": "#d2e4ff", "surface-tint": "#4d6078", "on-surface": "#191c1e", "surface-dim": "#d8dadd", "inverse-primary": "#b5c8e5", "on-secondary-fixed": "#001d34", "secondary-container": "#9bcbfd", "surface-container-high": "#e6e8eb", "tertiary-container": "#00263b", "on-tertiary": "#ffffff", "tertiary": "#000f1b", "secondary-fixed-dim": "#9bcbfd", "surface": "#f7f9fc", "on-tertiary-fixed": "#001e2f", "surface-bright": "#f7f9fc", "on-surface-variant": "#44474d", "on-tertiary-fixed-variant": "#004b6f", "on-primary-fixed-variant": "#354860", "surface-container": "#eceef1", "on-error": "#ffffff", "on-tertiary-container": "#2792ce", "error-container": "#ffdad6", "secondary-fixed": "#cfe5ff", "outline": "#74777d", "secondary": "#2f628e", "outline-variant": "#c4c6cd", "on-secondary-container": "#205681", "inverse-on-surface": "#eff1f4", "surface-variant": "#e0e3e6", "error": "#ba1a1a", "on-primary-fixed": "#071c32", "on-secondary-fixed-variant": "#0e4a75", "on-secondary": "#ffffff", "tertiary-fixed": "#cae6ff", "on-primary": "#ffffff", "primary-fixed-dim": "#b5c8e5", "on-background": "#191c1e", "surface-container-low": "#f2f4f7", "on-error-container": "#93000a" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-md": "1rem", "margin": "2rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "gutter": "1.5rem" }, "fontFamily": { "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "body-md": ["Inter"], "headline-xl": ["Plus Jakarta Sans"], "label-md": ["Inter"], "label-sm": ["Inter"], "headline-sm": ["Plus Jakarta Sans"] }, "fontSize": { "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }] } } } }</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-gutter flex items-center justify-between"><a class="flex items-center gap-space-sm" data-path="home" href="#"><div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[24px]">memory</span></div><span class="font-headline-md text-primary tracking-tight">Hi-Tech SMT</span></a><nav class="hidden lg:flex items-center gap-space-xl" data-active-classes="text-primary font-semibold"><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="home" href="#">Home</a><a class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-us" href="#">About Us</a><a class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="products" href="#">Products</a><a class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="solutions" href="#">Solutions</a><a class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#">Services</a><a class="text-body-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact-us" href="#">Contact Us</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center bg-primary text-on-primary font-label-md px-space-lg py-space-sm rounded-lg hover:bg-secondary transition-colors" data-path="discuss-project" href="#">Discuss Your Project</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Hero Section -->
+<section class="relative w-full min-h-[870px] flex items-center justify-center bg-primary overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-40 bg-cover bg-center" data-alt="An advanced state-of-the-art electronics manufacturing facility showing high-speed SMT placement machines, robotic arms, and precise PCBA assembly lines glowing under clean industrial lighting with deep navy and electric blue tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQuP4t7gGsgM9gE-T6G8a5NjfhZbSSPBocTeR2uW0UWhEPq8Zy5n6-doWWhp6AQkmQoElydMtHyj6_0noE4A06k5hogJhF1JzrdcPaErfyXVmPL1Yc-WmzxiJdUJsxXIluUuu-gdhoJeSYi4_VtqQPyNm3cM4muW0XLegE0AAnbttyZJP7jXSLjGLwXuDzMpdAdR61MaRtLe4Zt05ero74ufeAhjhpMKmTwhdob3o6')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/90 to-transparent z-10"></div>
+<div class="relative z-20 max-w-7xl mx-auto px-gutter py-space-xl w-full grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-8 flex flex-col items-start text-on-primary">
+<div class="inline-flex items-center gap-space-xs bg-primary-container/80 text-secondary-fixed-dim px-space-md py-space-xs rounded-lg mb-space-md border border-secondary/20">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-md tracking-wider uppercase">Enterprise SMT & PCBA Solutions</span>
+</div>
+<h1 class="font-headline-xl text-on-primary text-4xl sm:text-5xl lg:text-6xl tracking-tight mb-space-md leading-tight">
+          Engineering Smarter SMT & PCBA Manufacturing Solutions
+        </h1>
+<p class="font-body-lg text-primary-fixed-dim max-w-2xl mb-space-xl text-lg">
+          Empowering electronics manufacturers with world-class surface mount technology equipment, expert factory automation guidance, and end-to-end production line optimization.
+        </p>
+<div class="flex flex-wrap items-center gap-space-md">
+<a class="bg-secondary-fixed text-on-secondary-fixed font-label-md px-space-xl py-space-md rounded-lg hover:bg-tertiary-fixed-dim transition-all shadow-lg flex items-center gap-space-xs" href="#">
+<span>Explore Our Solutions</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="bg-primary-container text-on-primary font-label-md px-space-xl py-space-md rounded-lg hover:bg-primary-container/80 transition-all border border-secondary/30" href="#">
+            Contact Our Team
+          </a>
+</div>
+</div>
+<div class="lg:col-span-4 hidden lg:block">
+<div class="bg-primary-container/60 backdrop-blur-md p-space-xl rounded-xl border border-secondary/20 shadow-2xl flex flex-col gap-space-lg">
+<div class="flex items-center justify-between border-b border-secondary/20 pb-space-md">
+<span class="font-headline-sm text-on-primary">Live Telemetry</span>
+<span class="inline-flex items-center gap-space-xs bg-secondary/20 text-secondary-fixed-dim px-space-sm py-0.5 rounded text-xs font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed-dim animate-pulse"></span>
+              Operational
+            </span>
+</div>
+<div class="space-y-space-md">
+<div>
+<div class="flex justify-between text-body-sm text-primary-fixed-dim mb-space-xs">
+<span>Placement Speed (CPH)</span>
+<span class="font-semibold text-on-primary">98,500</span>
+</div>
+<div class="w-full bg-primary h-2 rounded-full overflow-hidden">
+<div class="bg-secondary-fixed h-full rounded-full w-[85%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-body-sm text-primary-fixed-dim mb-space-xs">
+<span>Line Efficiency</span>
+<span class="font-semibold text-on-primary">99.4%</span>
+</div>
+<div class="w-full bg-primary h-2 rounded-full overflow-hidden">
+<div class="bg-secondary-fixed h-full rounded-full w-[95%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-body-sm text-primary-fixed-dim mb-space-xs">
+<span>Defect Rate (PPM)</span>
+<span class="font-semibold text-on-primary">< 3.2</span>
+</div>
+<div class="w-full bg-primary h-2 rounded-full overflow-hidden">
+<div class="bg-secondary-fixed h-full rounded-full w-[15%]"></div>
+</div>
+</div>
+</div>
+<div class="pt-space-sm text-body-sm text-on-primary-container flex items-center justify-between">
+<span>ISO 9001 Certified Systems</span>
+<span class="material-symbols-outlined text-secondary-fixed-dim">shield</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Company Introduction -->
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-6 flex flex-col items-start">
+<span class="font-label-md uppercase tracking-wider text-secondary mb-space-xs">Established Expertise</span>
+<h2 class="font-headline-lg text-on-surface mb-space-md text-3xl sm:text-4xl">
+          Your Trusted Partner in Electronics Manufacturing
+        </h2>
+<p class="font-body-lg text-on-surface-variant mb-space-md leading-relaxed">
+          With over two decades of practical engineering experience in the surface mount technology sector, Hi-Tech SMT Systems delivers unparalleled consultation, high-precision equipment sourcing, and robust production line setups.
+        </p>
+<p class="font-body-md text-on-surface-variant mb-space-lg leading-relaxed">
+          Our strategic partnerships—including direct collaboration with JUKI Corporation's SMT division—allow us to bring cutting-edge modular placement machines, automated optical inspection, and seamless factory automation directly to your enterprise floor.
+        </p>
+<div class="grid grid-cols-2 gap-space-lg w-full mb-space-xl">
+<div class="bg-surface-container-low p-space-lg rounded-xl">
+<span class="font-headline-lg text-primary block mb-space-xs">20+</span>
+<span class="font-body-sm text-on-surface-variant">Years of Industry Leadership</span>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-xl">
+<span class="font-headline-lg text-primary block mb-space-xs">500+</span>
+<span class="font-body-sm text-on-surface-variant">Production Lines Deployed</span>
+</div>
+</div>
+<a class="bg-primary text-on-primary font-label-md px-space-xl py-space-md rounded-lg hover:bg-secondary transition-colors inline-flex items-center gap-space-xs" href="#">
+<span>Discover Our Company</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="lg:col-span-6">
+<div class="relative rounded-xl overflow-hidden shadow-xl bg-surface-container-high h-[450px] bg-cover bg-center" data-alt="A brightly lit industrial factory floor featuring advanced SMT production lines with robotic pick-and-place machines and precision circuit board manufacturing equipment under sleek modern architectural lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD4Zjyy3ThjbX0dZK2ZjDpbnPgcw9fI_lEvrrWcFQxVlJV7JRKLI8IIG5_7a65PA70pajX5Hmkqrsg5KJXiwYKR4ymu12cy3YfqTzd_icXo2rrHeArKsFPFNMJY8QNOMr2ew4UyOmyD-Gm3ozP5VIXybbBiHtV72Qo-QMxstFGUmiv5Wvn6RcZpdvMIpaHdOu89p3Rym4Qp0AXdN8dj575Eq36IkXRFJY3WLq1bMSPg')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent flex items-end p-space-xl">
+<div class="text-on-primary">
+<span class="font-label-md uppercase tracking-wider text-secondary-fixed-dim">Global Standards</span>
+<p class="font-headline-md text-on-primary">Precision Engineering & Automated Workflow</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Expertise Section -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="font-label-md uppercase tracking-wider text-secondary mb-space-xs block">Core Competencies</span>
+<h2 class="font-headline-lg text-on-surface text-3xl sm:text-4xl mb-space-md">Our Areas of Expertise</h2>
+<p class="font-body-lg text-on-surface-variant">Comprehensive industrial capabilities tailored for modern electronics assembly and high-yield PCBA facilities.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Card 1 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center mb-space-lg group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[24px]">architecture</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">SMT Production Line Planning & Consultation</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">End-to-end blueprinting and capacity calculation for high-efficiency surface mount assembly plants.</p>
+</div>
+<a class="text-label-md text-secondary font-semibold inline-flex items-center gap-space-xs group-hover:translate-x-1 transition-transform" href="#">
+<span>Read More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center mb-space-lg group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[24px]">memory</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Complete PCBA Manufacturing Solutions</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">Integrated hardware, software, and stencil solutions ensuring zero-defect circuit board assembly.</p>
+</div>
+<a class="text-label-md text-secondary font-semibold inline-flex items-center gap-space-xs group-hover:translate-x-1 transition-transform" href="#">
+<span>Read More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center mb-space-lg group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[24px]">precision_manufacturing</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Surface Mount Technology Equipment</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">High-speed modular placers, screen printers, and advanced reflow ovens from industry leaders.</p>
+</div>
+<a class="text-label-md text-secondary font-semibold inline-flex items-center gap-space-xs group-hover:translate-x-1 transition-transform" href="#">
+<span>Read More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center mb-space-lg group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[24px]">settings_input_component</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Through-Hole Assembly Solutions</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">Specialized insertion systems and selective soldering integration for hybrid component layouts.</p>
+</div>
+<a class="text-label-md text-secondary font-semibold inline-flex items-center gap-space-xs group-hover:translate-x-1 transition-transform" href="#">
+<span>Read More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center mb-space-lg group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[24px]">trending_up</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Production Process Optimization</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">Data-driven workflow tuning to eliminate bottlenecks and maximize throughput velocity.</p>
+</div>
+<a class="text-label-md text-secondary font-semibold inline-flex items-center gap-space-xs group-hover:translate-x-1 transition-transform" href="#">
+<span>Read More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 6 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center mb-space-lg group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[24px]">factory</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Factory Setup & Expansion Support</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">Turnkey greenfield facility installations and brownfield plant expansions managed seamlessly.</p>
+</div>
+<a class="text-label-md text-secondary font-semibold inline-flex items-center gap-space-xs group-hover:translate-x-1 transition-transform" href="#">
+<span>Read More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 7 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center mb-space-lg group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[24px]">inventory_2</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Technical Product Selection & Guidance</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">Expert advisory on machine specifications, feeder compatibility, and nozzle configurations.</p>
+</div>
+<a class="text-label-md text-secondary font-semibold inline-flex items-center gap-space-xs group-hover:translate-x-1 transition-transform" href="#">
+<span>Read More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 8 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+<div>
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary flex items-center justify-center mb-space-lg group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[24px]">handshake</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Project Coordination & Implementation</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">Rigorous project management from initial site survey to final factory acceptance testing (FAT).</p>
+</div>
+<a class="text-label-md text-secondary font-semibold inline-flex items-center gap-space-xs group-hover:translate-x-1 transition-transform" href="#">
+<span>Read More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us? -->
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="font-label-md uppercase tracking-wider text-secondary mb-space-xs block">Competitive Advantage</span>
+<h2 class="font-headline-lg text-on-surface text-3xl sm:text-4xl mb-space-md">Experience, Expertise & Manufacturing Excellence</h2>
+<p class="font-body-lg text-on-surface-variant">Why tier-one electronics brands rely on Hi-Tech SMT Systems for mission-critical deployments.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-xl">
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col items-start">
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-lg">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Proven Industry Track Record</h3>
+<p class="font-body-sm text-on-surface-variant leading-relaxed">Two decades of successful deployments across automotive, medical, aerospace, and consumer electronics sectors.</p>
+</div>
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col items-start">
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-lg">
+<span class="material-symbols-outlined text-[24px]">engineering</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Elite Engineering Specialists</h3>
+<p class="font-body-sm text-on-surface-variant leading-relaxed">Certified SMT engineers providing localized calibration, maintenance training, and rapid troubleshooting support.</p>
+</div>
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col items-start">
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-lg">
+<span class="material-symbols-outlined text-[24px]">bolt</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Cutting-Edge Equipment Ecosystem</h3>
+<p class="font-body-sm text-on-surface-variant leading-relaxed">Exclusive access to top-tier SMT machinery, intelligent component storage, and AI-driven quality inspection tools.</p>
+</div>
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col items-start">
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-lg">
+<span class="material-symbols-outlined text-[24px]">support_agent</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Dedicated Lifecycle Support</h3>
+<p class="font-body-sm text-on-surface-variant leading-relaxed">24/7 technical assistance, scheduled preventive maintenance programs, and authentic spare parts supply chains.</p>
+</div>
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col items-start">
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-lg">
+<span class="material-symbols-outlined text-[24px]">task_alt</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Rigorous Quality Assurance</h3>
+<p class="font-body-sm text-on-surface-variant leading-relaxed">Adherence to IPC standards and stringent ISO-compliant validation processes prior to equipment handover.</p>
+</div>
+<div class="bg-surface-container-low p-space-xl rounded-xl flex flex-col items-start">
+<div class="w-12 h-12 rounded-lg bg-primary text-on-primary flex items-center justify-center mb-space-lg">
+<span class="material-symbols-outlined text-[24px]">hub</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-space-sm">Seamless Factory Integration</h3>
+<p class="font-body-sm text-on-surface-variant leading-relaxed">Integration of MES (Manufacturing Execution Systems) and ERP platforms for real-time factory telemetry.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Solutions Overview -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl">
+<div>
+<span class="font-label-md uppercase tracking-wider text-secondary mb-space-xs block">Tailored Offerings</span>
+<h2 class="font-headline-lg text-on-surface text-3xl sm:text-4xl">Complete Solutions for Your Manufacturing Needs</h2>
+</div>
+<p class="font-body-md text-on-surface-variant max-w-md mt-space-md md:mt-0">
+          Scalable pathways designed to elevate your production output, whether building a brand new facility or modernizing legacy hardware.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+<div class="bg-surface p-space-xl rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<span class="font-label-md text-secondary font-semibold uppercase mb-space-xs block">Solution 01</span>
+<h3 class="font-headline-md text-on-surface mb-space-md">New SMT Production Line Planning</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">Comprehensive consultation and turnkey design for greenfield electronics assembly plants, optimizing floor space and component flow.</p>
+</div>
+<a class="inline-flex items-center gap-space-xs bg-primary text-on-primary px-space-lg py-space-sm rounded-lg font-label-md hover:bg-secondary transition-colors self-start" href="#">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="bg-surface p-space-xl rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<span class="font-label-md text-secondary font-semibold uppercase mb-space-xs block">Solution 02</span>
+<h3 class="font-headline-md text-on-surface mb-space-md">Existing Production Line Expansion</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">Strategic integration of high-speed placement modules and automated loaders to scale up your current manufacturing capacity effortlessly.</p>
+</div>
+<a class="inline-flex items-center gap-space-xs bg-primary text-on-primary px-space-lg py-space-sm rounded-lg font-label-md hover:bg-secondary transition-colors self-start" href="#">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="bg-surface p-space-xl rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<span class="font-label-md text-secondary font-semibold uppercase mb-space-xs block">Solution 03</span>
+<h3 class="font-headline-md text-on-surface mb-space-md">Manufacturing Technology Upgrades</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">Modernize outdated machinery with state-of-the-art vision inspection systems, advanced reflow ovens, and smart feeders.</p>
+</div>
+<a class="inline-flex items-center gap-space-xs bg-primary text-on-primary px-space-lg py-space-sm rounded-lg font-label-md hover:bg-secondary transition-colors self-start" href="#">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="bg-surface p-space-xl rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<span class="font-label-md text-secondary font-semibold uppercase mb-space-xs block">Solution 04</span>
+<h3 class="font-headline-md text-on-surface mb-space-md">PCBA Production Solutions</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">End-to-end PCBA assembly optimization combining solder paste printing, high-precision placement, and rigorous SPI/AOI testing.</p>
+</div>
+<a class="inline-flex items-center gap-space-xs bg-primary text-on-primary px-space-lg py-space-sm rounded-lg font-label-md hover:bg-secondary transition-colors self-start" href="#">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="bg-surface p-space-xl rounded-xl shadow-sm flex flex-col justify-between lg:col-span-2">
+<div>
+<span class="font-label-md text-secondary font-semibold uppercase mb-space-xs block">Solution 05</span>
+<h3 class="font-headline-md text-on-surface mb-space-md">Production Process Improvement</h3>
+<p class="font-body-sm text-on-surface-variant mb-space-lg">Advanced analytical auditing of cycle times, feeder setups, and material handling to eliminate micro-stoppages and boost overall equipment effectiveness (OEE).</p>
+</div>
+<a class="inline-flex items-center gap-space-xs bg-primary text-on-primary px-space-lg py-space-sm rounded-lg font-label-md hover:bg-secondary transition-colors self-start" href="#">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Manufacturing Process -->
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="font-label-md uppercase tracking-wider text-secondary mb-space-xs block">Step-by-Step Methodology</span>
+<h2 class="font-headline-lg text-on-surface text-3xl sm:text-4xl mb-space-md">Our Proven Implementation Process</h2>
+<p class="font-body-lg text-on-surface-variant">A structured, risk-free roadmap guiding your SMT project from initial concept to full-scale production.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-space-lg relative">
+<!-- Step 1 -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col items-start relative">
+<span class="font-headline-xl text-secondary/30 mb-space-sm">01</span>
+<h3 class="font-headline-sm text-on-surface mb-space-xs">Understand Requirements</h3>
+<p class="font-body-sm text-on-surface-variant">Detailed consultation to capture your throughput goals, component types, and facility constraints.</p>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col items-start relative">
+<span class="font-headline-xl text-secondary/30 mb-space-sm">02</span>
+<h3 class="font-headline-sm text-on-surface mb-space-xs">Analyse Requirements</h3>
+<p class="font-body-sm text-on-surface-variant">In-depth engineering analysis of line balancing, feeder capacities, and cycle time simulations.</p>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col items-start relative">
+<span class="font-headline-xl text-secondary/30 mb-space-sm">03</span>
+<h3 class="font-headline-sm text-on-surface mb-space-xs">Recommend Equipment</h3>
+<p class="font-body-sm text-on-surface-variant">Curated machinery proposals featuring optimal SMT placers, printers, and inspection tools.</p>
+</div>
+<!-- Step 4 -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col items-start relative">
+<span class="font-headline-xl text-secondary/30 mb-space-sm">04</span>
+<h3 class="font-headline-sm text-on-surface mb-space-xs">Coordinate Implementation</h3>
+<p class="font-body-sm text-on-surface-variant">Turnkey project management covering delivery, electrical setup, and factory integration.</p>
+</div>
+<!-- Step 5 -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col items-start relative">
+<span class="font-headline-xl text-secondary/30 mb-space-sm">05</span>
+<h3 class="font-headline-sm text-on-surface mb-space-xs">Support Production Readiness</h3>
+<p class="font-body-sm text-on-surface-variant">Operator training, trial runs, and fine-tuning to ensure flawless ramp-up and stable operation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Call-to-Action Section -->
+<section class="w-full py-space-xl bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto px-gutter text-center flex flex-col items-center">
+<div class="w-16 h-16 rounded-full bg-primary-container flex items-center justify-center mb-space-lg border border-secondary/30">
+<span class="material-symbols-outlined text-[32px] text-secondary-fixed-dim">engineering</span>
+</div>
+<h2 class="font-headline-xl text-3xl sm:text-4xl mb-space-md max-w-2xl">
+        Planning Your Next SMT Manufacturing Project?
+      </h2>
+<p class="font-body-lg text-primary-fixed-dim max-w-xl mb-space-xl">
+        Connect with our senior SMT engineers today to discuss your plant requirements, equipment specifications, and custom automation goals.
+      </p>
+<div class="flex flex-wrap justify-center gap-space-md">
+<a class="bg-secondary-fixed text-on-secondary-fixed font-label-md px-space-xl py-space-md rounded-lg hover:bg-tertiary-fixed-dim transition-all shadow-lg flex items-center gap-space-xs" href="#">
+<span>Request a Consultation</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="bg-primary-container text-on-primary font-label-md px-space-xl py-space-md rounded-lg hover:bg-primary-container/80 transition-all border border-secondary/30" href="#">
+          Speak With An Expert
+        </a>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low py-space-xl border-t border-surface-variant"><div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-xl"><div><div class="flex items-center gap-space-sm mb-space-md"><div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[20px]">memory</span></div><span class="font-headline-sm text-primary">Hi-Tech SMT</span></div><p class="text-body-sm text-on-surface-variant">Advanced Surface Mount Technology and PCBA enterprise solutions engineered for precision manufacturing.</p></div><div><h4 class="font-headline-sm text-on-surface mb-space-md">Navigation</h4><ul class="space-y-space-sm"><li><a class="text-body-sm text-on-surface-variant hover:text-on-surface" href="#">Products</a></li><li><a class="text-body-sm text-on-surface-variant hover:text-on-surface" href="#">Solutions</a></li><li><a class="text-body-sm text-on-surface-variant hover:text-on-surface" href="#">Services</a></li><li><a class="text-body-sm text-on-surface-variant hover:text-on-surface" href="#">About Us</a></li></ul></div><div><h4 class="font-headline-sm text-on-surface mb-space-md">Compliance</h4><ul class="space-y-space-sm"><li><a class="text-body-sm text-on-surface-variant hover:text-on-surface" href="#">ISO 9001 Certification</a></li><li><a class="text-body-sm text-on-surface-variant hover:text-on-surface" href="#">RoHS Compliance</a></li><li><a class="text-body-sm text-on-surface-variant hover:text-on-surface" href="#">Privacy Policy</a></li><li><a class="text-body-sm text-on-surface-variant hover:text-on-surface" href="#">Terms of Service</a></li></ul></div><div><h4 class="font-headline-sm text-on-surface mb-space-md">Global Headquarters</h4><p class="text-body-sm text-on-surface-variant mb-space-sm">100 Precision Way, Industrial Park</p><p class="text-body-sm text-on-surface-variant">Tech City, TC 90210</p></div></div><div class="max-w-7xl mx-auto px-gutter pt-space-lg border-t border-surface-variant flex flex-col sm:flex-row items-center justify-between text-body-sm text-on-surface-variant"><p>© 2024 Hi-Tech SMT Systems. All rights reserved.</p><div class="flex gap-space-lg mt-space-sm sm:mt-0"><a class="hover:text-on-surface" href="#">Support</a><a class="hover:text-on-surface" href="#">Security</a><a class="hover:text-on-surface" href="#">Contact</a></div></div></footer></body></html>

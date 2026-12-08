@@ -1,0 +1,108 @@
+Specifications
+
+Multitask Platform
+
+Multitask Platform
+
+JM-10 JM-20
+M-size board L-sized board XL-sized board JUKI's Latest Technology
+. Single Clamp 410x250mm 410x360mm 410x560mm
+Board Size ;
+Double Clamp - 800x360mm*! 800x560mm 5 e
+PCB Weight Max. 2kg Max. 4kg
+gee ; - Introducing the JM Series
+
+Component Height = Beane - 5
+
+Laser recognition
+
+0603~033.5mm
+
+0603~050mm
+
+- Automating the Manual
+
+e
+Component Size Vision 54mm view camera O3mm~O033.5mm O3mm~05 0mm I T P
+recognition** 27mm view camera 1005~024mm 1005~024mm nser 10M TOCeSS
+Insertion Speed Vacuum (J UK I Condition) 0.8 sec/part 0.8 sec/part™® 3E EVOLUTION
+Gripper (J UKI Condition) 1.3 sec/part 1.3 sec/part*?
+Placement Accuracy Chip (Optimal) 17,500 CPH 15,500 CPH*?
+(SMD) IC 4,100 CPH 4,200 CPH®?
+Placement Accuracy Laser recognition +0.05mm (30) +0.05mm (+30)
+(SMD) Vision recognition*? +0.04mm +0.04mm
+Residual number of components control *? le) eo)
+Power supply 200 to 4 1 5 VAC 3-phase 200 to 4 15 VAC 3-phase
+Apparent power 1.8KVA 2.0kVA
+Circuit breaker *? fe) O
+Operation air pressure 0.5+0.05 Mpa 0.5+0.05 MPa Auto Insertion Surface
+Air consumption sol/min peice a somp 5 0 L/min (AI) Technol 0
+Vacuum pomp O*? O
+950mm conveyor height *2 fe) O
+Machine dimension (WxDxH) ** 1,445x1,295x1,460mm 1,500x 1,657 1,550mm 1,500x 1,89 2 x1,550mm
+
+Mass (Approximately) 1,00 0kg 1,760kg 1,985kg
+
+1 Requires long PWB option (indexes PWB twice)
+%<2 Optional specification.
+
+Options
+
+3 For component height 28mm.
+4 Dimensions of machine described are for conveyor height 900mm.
+
+Multitask Platform Multitask Platform
+JM-10 JM-20
+
+M-size board L-sized board X L-sized board
+ATC 6-6 e -
+ATC 10-12 - e
+Check nozzle base™* - e
+C-AT C (ATC for Chuck nozzle) - e
+Rear side operation unit 2 e
+Conveyor extension 150mm - e
+Conveyor extension 250mm - e
+Conveyor guide 100mm e -
+Three-color signal light (with buzzer) C) e
+Vacuum pump e (Standard)
+Main line filter e e
+Circuit breaker e e
+Conveyor height 9 5 0mm e e
+Placement Force Control - e
+
+Long board support - e (Standard)
+
+Vision centering System(54mm view camera) e
+Vision centering System(27 mm view camera) e
+SMT feeder version bank(Selectable Front and/or Rear) -
+SMT connector bracket 2
+MI Line Optimizer”? e
+Residual number of components control C)
+1 For bere chuck nozzle, separate custom parts The JM-20 is an eco-friendly product which complies with JUKI
+Mil be required. — . ECO PRODUCTS standards for protecting the environment.
+%2 This option is available for line control ‘
+optimization. @The machine complies with the “Juki Group Green Procurement Al
+Guidelines” on the use of hazardous substances, which is stricter JAB ha
+than other restrictions, such as those of the RoHS Directive. cMoot Iso 14001
+For details of JUKI ECO PRODUCTS, refer to: http://www. juki.co,jp/eco_e/index.htm| JSAES89 089
+¥The RoHS Directive is an EU Directive limiting the use of 6 hazardous substances(lead, hexavalent chromium, mercury, JUKI CORPORATION HEAD OFFICE
+cadmium,PBB and PBDE) in electrical and electronic equipment. The Juki Green Procurement Guideline is the voluntarily established The activities of research, development, design, sales,
+
+criteria to eliminate not only the aforementioned six substances, but also other ones which also adversely affect the environment. distribution, and maintenance services of industrial sewin
+machines, household sewing machines and industrial robots, etc.,
+including sales and maintenance services of data entry systems.
+
+Please refer to the product specifications for details.
+
+atLii®
+
+MANUFACTURER: JUKI CORPORATION
+INQUIRY : JUKI AUTOMATION SYSTEMS CORPORATION
+
+2-11-1, Tsurumaki, Tama-shi, Tokyo 206-8551, JAPAN
+TEL.81-42-357-2321 FAX.81-42-357-2297
+
+JUKI Specifications and appearance may be changed without notice.
+
+http:// www.juki.co.jp Aug-2013/Rev.02
+

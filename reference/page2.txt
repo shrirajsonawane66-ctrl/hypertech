@@ -1,0 +1,110 @@
+Higher quality and labor savings by automating manual insertion
+| Wide variety of feedertypes?
+
+Multitask Platform
+
+M-10
+
+IM-20
+
+Advanced model for
+larger/heavier components and
+larger boards
+
+Compact model for applications
+with smaller components
+
+The laser sensor is ideal for lead tip detection leading to improved insertion process
+
+Optical source .
+| Center of rotation
+
+Components are rotated 360 degrees
+t ] | in the laser. The entire outline of the
+component is measured accurately
+
+] )
+QS cece by a high resolution CCD sensor. The
+8 ° ° ° exact component position and angle
+} J)
+
+0000
+
+are obtained in a fraction of a second
+| without a side trip to a camera.After
+measuring the component body, the
+lead tips are measured to ensure
+accurate insertion.
+
+Light-sensitive element
+
+Laser sensor integrated
+into placement head
+
+Recognizing Recognition result | Recognition result | Recognition image
+
+component (body) (lead) Improved placement quality with component detection function
+
+Laser detects component presence from pick to
+placement,reducing defects.
+
+opRrteneegs, Component dimension Component fall check Release check
+aa)
+ww —
+Laser Laser
+
+. . Compare the dimensions Laser checks if the Laser checks if the
+6606: of the part picked to the component falls before component is properly
+
+oot ree component data to placement. released on the board
+
+ensure the right part is after placement.
+
+picked.
+
+Feeders for tape, stick, radial, axial, tray, and bulk components.
+A wide variety of custom feeders are also available
+
+| Tape feeder types
+
+Axial Feeder Tape Feeder
+
+Radial Feeder Radial Feeder for Axial Feeder
+(MRF-S/MRE -L) snap-in MRF-LF MAF-S MAF-L (SMT)
+CTFR
+| Stick feeder | | Bulk and tray feeders |
+
+4
+a
+= |
+«le
+Stick Feeder Bowl Feeder Bowl Feeder for large Tray Holder Matrix Tray server
+MBF (fixed) component MBF-L TRS
+MBF-C(tolley) (tolley)
+a)
+Feeder capacity
+Tape — Radial feeder Axial Feeder Bowl Feeder tray 2K6
+feeder in Stick
+case of Feeder _ x ra
+8mm tape | — MRF-S MRF-L MAF-S MAF-L MBF MBF-C”> wert | oD MTS
+JM-10 60 20 14 16 12 12 12" 1 2 1 1
+JM-20 80 26 20 22 16 16 2 2 2 1
+
+1 Customization possible.
+>k2 Please contact our sales person for tray specification detail.
+>3 Max applicable number of same feeders (Front & Rear total).
+
+JUKI has many years of experience making specialty nozzles
+for a wide variety of applications.
+
+3&4 Max 2 units for MBF bank, max 1 unit for mechanical bank.
+2¥5 Applicable only on front side.
+2X6 Applicable only on rear side.
+
+We provide world wide support for our multi-national
+customers.
+
+Our global network enables quick
+response for your customization
+request.
+
